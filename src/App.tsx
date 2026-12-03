@@ -10,6 +10,7 @@ import {
   Layers,
   ExternalLink,
   Cpu,
+  BarChart3,
 } from 'lucide-react';
 import type {
   GeneGradient,
@@ -22,6 +23,7 @@ import { Studio3B1B } from './components/Studio3B1B';
 import { DriverExplorer } from './components/DriverExplorer';
 import { PathwayExplorer } from './components/PathwayExplorer';
 import { MethodologyPdfSection } from './components/MethodologyPdfSection';
+import { EffectSizeRankingsSection } from './components/EffectSizeRankingsSection';
 
 export function App() {
   const [summary, setSummary] = useState<HeightSummary | null>(null);
@@ -97,6 +99,9 @@ export function App() {
 
           <nav className="hidden md:flex items-center gap-5 text-xs font-semibold text-slate-300">
             <a href="#biology" className="hover:text-sky-300 transition">6 Biological Axes</a>
+            <a href="#rankings" className="hover:text-amber-300 transition flex items-center gap-1">
+              <BarChart3 className="w-3.5 h-3.5 text-amber-400" /> Rankings vs. ACAN
+            </a>
             <a href="#studio" className="hover:text-sky-300 transition flex items-center gap-1">
               <Film className="w-3.5 h-3.5 text-sky-400" /> 3B1B Studio
             </a>
@@ -270,6 +275,9 @@ export function App() {
             ))}
           </div>
         </section>
+
+        {/* EFFECT-SIZE RANKINGS VS ACAN */}
+        <EffectSizeRankingsSection onSelectGene={jumpToGene} />
 
         {/* 3BLUE1BROWN VIDEO & INTERACTIVE STUDIO */}
         <Studio3B1B gradients={gradients} chapters={chapters} />
