@@ -1,0 +1,70 @@
+{
+  "total_duration": 359.89,
+  "total_mmss": "6:00",
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Beyond Discrete Masks: 826,066 Exomes & Standing Height",
+      "short": "Beyond Discrete Masks",
+      "start": 0.0,
+      "duration": 40.91,
+      "timestamp": "0:00"
+    },
+    {
+      "id": 2,
+      "title": "Exact Closed-Form Conjugate Bayesian Gaussian Meta-Regression",
+      "short": "Exact Gaussian Marginal Likelihood",
+      "start": 40.91,
+      "duration": 46.64,
+      "timestamp": "0:41"
+    },
+    {
+      "id": 3,
+      "title": "Four Orthogonal Axes & Bidirectional Stature Polarity",
+      "short": "4-Axis & Bidirectional Height",
+      "start": 87.55,
+      "duration": 45.63,
+      "timestamp": "1:28"
+    },
+    {
+      "id": 4,
+      "title": "Zero Giant-Gene & Clonal Hematopoiesis False Positives",
+      "short": "Calibration & Zero False Positives",
+      "start": 133.18,
+      "duration": 39.42,
+      "timestamp": "2:13"
+    },
+    {
+      "id": 5,
+      "title": "Head-to-Head vs. Kosmicki et al.: The Bayesian Rescue Zone",
+      "short": "The Bayesian Rescue Zone",
+      "start": 172.6,
+      "duration": 38.89,
+      "timestamp": "2:53"
+    },
+    {
+      "id": 6,
+      "title": "Continuous AlphaMissense Rescues: Chromatin, Kinases & Proteostasis",
+      "short": "AlphaMissense Dose-Response Rescues",
+      "start": 211.49,
+      "duration": 43.95,
+      "timestamp": "3:31"
+    },
+    {
+      "id": 7,
+      "title": "Tall-Stature Growth Brakes, Growth-Plate Matrix & Somatic Separation",
+      "short": "Growth Brakes & Somatic Separation",
+      "start": 255.44,
+      "duration": 59.1,
+      "timestamp": "4:15"
+    },
+    {
+      "id": 8,
+      "title": "Six Physiological Axes & Exact-Universe Pathway Convergence",
+      "short": "Six Biological Axes & Portal",
+      "start": 314.54,
+      "duration": 45.35,
+      "timestamp": "5:15"
+    }
+  ]
+}

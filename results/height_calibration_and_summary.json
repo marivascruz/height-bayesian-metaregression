@@ -1,0 +1,107 @@
+{
+  "n_raw_coding_excl_igll5": 12011721,
+  "n_pruned_r005": 11917677,
+  "n_ld_coupled_vids": 189185,
+  "n_genes_tested": 19009,
+  "cal_primary": {
+    "n_variants_total": 11917677,
+    "med_z_raw": 0.00427,
+    "mad_z_raw": 1.03011,
+    "lam_meta": 1.06113,
+    "mu_meta": -0.001211,
+    "gene_level_lambda_gc": 1.4097,
+    "tau0_trim005": 0.00557,
+    "tau0_trim025": 0.00252,
+    "tau0_used": 0.01,
+    "prior_scales": [
+      0.25,
+      0.5,
+      1.0
+    ]
+  },
+  "cal_small_s": {
+    "n_variants_total": 11917677,
+    "med_z_raw": 0.00427,
+    "mad_z_raw": 1.03011,
+    "lam_meta": 1.06113,
+    "mu_meta": -0.001211,
+    "gene_level_lambda_gc": 1.4097,
+    "tau0_trim005": 0.00557,
+    "tau0_trim025": 0.00252,
+    "tau0_used": 0.01,
+    "prior_scales": [
+      0.1,
+      0.25,
+      0.5
+    ]
+  },
+  "cal_ur": {
+    "n_variants_total": 11727380,
+    "med_z_raw": 0.00462,
+    "mad_z_raw": 1.02901,
+    "lam_meta": 1.05887,
+    "mu_meta": -0.001373,
+    "gene_level_lambda_gc": 1.3306,
+    "tau0_trim005": 0.00692,
+    "tau0_trim025": 0.00265,
+    "tau0_used": 0.01,
+    "prior_scales": [
+      0.25,
+      0.5,
+      1.0
+    ]
+  },
+  "igll5_audit": {
+    "gene_id": "ENSG00000254709",
+    "gene_name": "IGLL5",
+    "chr": "chr22",
+    "n_variants": 418,
+    "n_pLoF": 48,
+    "n_missense": 361,
+    "sum_mac": 6925,
+    "mad_gene": 0.9823,
+    "precision_W0": 8833.389,
+    "alpha_map": -0.0,
+    "alpha_se": 0.01064,
+    "beta_con_map": -0.10851,
+    "beta_am_map": 0.03113,
+    "beta_plof_map": -0.02974,
+    "beta_m1_lof_map": -0.0326,
+    "beta_m2_am_map": 0.03141,
+    "beta_m3_con_map": -0.08261,
+    "primary_driver": "HMM Constraint (M3)",
+    "driver_effect_sd": -0.08261,
+    "stature_direction": "Short (-)",
+    "log10_BF_intercept": -1.4681,
+    "log10_BF_beta_BMA": -0.62288,
+    "log10_BF_beta_M7": -1.49904,
+    "log10_BF_joint": -1.03107,
+    "log10_BF_beta_M1_LoF_only": -0.85647,
+    "log10_BF_beta_M2_AM_only": -0.72893,
+    "log10_BF_beta_M3_Constraint_only": -0.01826,
+    "log10_BF_beta_M4_LoF_Constraint": -0.86696,
+    "log10_BF_beta_M5_AM_LoF": -1.49545,
+    "log10_BF_beta_M6_AM_Constraint": -0.73538,
+    "log10_BF_beta_M7_AM_LoF_Constraint": -1.49904
+  },
+  "kosmicki_exome_bonf_p": 2.617115938236064e-06,
+  "kosmicki_top207_p_cutoff": 1.50065e-09,
+  "counts_primary": {
+    "log10BF_ge_4": 134,
+    "log10BF_ge_3": 171,
+    "log10BF_ge_2": 228,
+    "new_beyond_top207_ge_4": 23,
+    "new_beyond_genep_bonf_ge_4": 3,
+    "new_beyond_all_masks_ge_4": 0,
+    "new_beyond_genep_bonf_ge_3": 12,
+    "new_beyond_all_masks_ge_3": 6
+  },
+  "counts_small_s": {
+    "log10BF_ge_4": 142,
+    "log10BF_ge_3": 184
+  },
+  "counts_ur": {
+    "log10BF_ge_4": 124,
+    "log10BF_ge_3": 162
+  }
+}

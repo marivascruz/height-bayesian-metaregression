@@ -1,0 +1,4052 @@
+{
+  "H1-10": {
+    "gene": "H1-10",
+    "n_variants": 279,
+    "n_plof": 10,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 169,
+        "mean_sd": 0.005,
+        "se_sd": 0.0184,
+        "mean_cm": 0.04,
+        "sum_mac": 2431
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 18,
+        "mean_sd": -0.0161,
+        "se_sd": 0.0303,
+        "mean_cm": -0.13,
+        "sum_mac": 902
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 23,
+        "mean_sd": -0.0345,
+        "se_sd": 0.1048,
+        "mean_cm": -0.28,
+        "sum_mac": 75
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 36,
+        "mean_sd": -0.4701,
+        "se_sd": 0.0908,
+        "mean_cm": -3.76,
+        "sum_mac": 100
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 10,
+        "mean_sd": -0.4405,
+        "se_sd": 0.1815,
+        "mean_cm": -3.52,
+        "sum_mac": 25
+      }
+    ],
+    "top_variant_z": -3.74,
+    "top_variant_mac": 15,
+    "bf_loo1_max_axis": 5.34
+  },
+  "SMAD3": {
+    "gene": "SMAD3",
+    "n_variants": 279,
+    "n_plof": 20,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 98,
+        "mean_sd": -0.0502,
+        "se_sd": 0.029,
+        "mean_cm": -0.4,
+        "sum_mac": 981
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 21,
+        "mean_sd": -0.0486,
+        "se_sd": 0.1125,
+        "mean_cm": -0.39,
+        "sum_mac": 65
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 38,
+        "mean_sd": 0.119,
+        "se_sd": 0.0698,
+        "mean_cm": 0.95,
+        "sum_mac": 169
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 95,
+        "mean_sd": 0.292,
+        "se_sd": 0.0601,
+        "mean_cm": 2.34,
+        "sum_mac": 228
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 20,
+        "mean_sd": 0.5167,
+        "se_sd": 0.1779,
+        "mean_cm": 4.13,
+        "sum_mac": 26
+      }
+    ],
+    "top_variant_z": 3.31,
+    "top_variant_mac": 1,
+    "bf_loo1_max_axis": 4.12
+  },
+  "H2AC21": {
+    "gene": "H2AC21",
+    "n_variants": 164,
+    "n_plof": 25,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 34,
+        "mean_sd": -0.0657,
+        "se_sd": 0.0677,
+        "mean_cm": -0.53,
+        "sum_mac": 179
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 9,
+        "mean_sd": -0.0167,
+        "se_sd": 0.1711,
+        "mean_cm": -0.13,
+        "sum_mac": 28
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 15,
+        "mean_sd": -0.1489,
+        "se_sd": 0.1366,
+        "mean_cm": -1.19,
+        "sum_mac": 44
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 68,
+        "mean_sd": -0.208,
+        "se_sd": 0.0477,
+        "mean_cm": -1.66,
+        "sum_mac": 360
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 25,
+        "mean_sd": -0.2305,
+        "se_sd": 0.0888,
+        "mean_cm": -1.84,
+        "sum_mac": 104
+      }
+    ],
+    "top_variant_z": -2.88,
+    "top_variant_mac": 33,
+    "bf_loo1_max_axis": 4.01
+  },
+  "CHSY1": {
+    "gene": "CHSY1",
+    "n_variants": 913,
+    "n_plof": 35,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 568,
+        "mean_sd": 0.0085,
+        "se_sd": 0.0096,
+        "mean_cm": 0.07,
+        "sum_mac": 9006
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 92,
+        "mean_sd": 0.0605,
+        "se_sd": 0.0306,
+        "mean_cm": 0.48,
+        "sum_mac": 879
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 99,
+        "mean_sd": -0.0349,
+        "se_sd": 0.0255,
+        "mean_cm": -0.28,
+        "sum_mac": 1267
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 105,
+        "mean_sd": -0.1038,
+        "se_sd": 0.0413,
+        "mean_cm": -0.83,
+        "sum_mac": 481
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 35,
+        "mean_sd": -0.6096,
+        "se_sd": 0.1212,
+        "mean_cm": -4.88,
+        "sum_mac": 56
+      }
+    ],
+    "top_variant_z": -3.51,
+    "top_variant_mac": 4,
+    "bf_loo1_max_axis": 4.59
+  },
+  "KLHL36": {
+    "gene": "KLHL36",
+    "n_variants": 795,
+    "n_plof": 53,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 431,
+        "mean_sd": 0.0114,
+        "se_sd": 0.0113,
+        "mean_cm": 0.09,
+        "sum_mac": 6544
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 106,
+        "mean_sd": 0.0397,
+        "se_sd": 0.0298,
+        "mean_cm": 0.32,
+        "sum_mac": 933
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 87,
+        "mean_sd": 0.1173,
+        "se_sd": 0.0446,
+        "mean_cm": 0.94,
+        "sum_mac": 418
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 110,
+        "mean_sd": 0.2452,
+        "se_sd": 0.0506,
+        "mean_cm": 1.96,
+        "sum_mac": 324
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 53,
+        "mean_sd": 0.2954,
+        "se_sd": 0.0934,
+        "mean_cm": 2.36,
+        "sum_mac": 95
+      }
+    ],
+    "top_variant_z": 3.16,
+    "top_variant_mac": 4,
+    "bf_loo1_max_axis": 3.89
+  },
+  "CSNK2A2": {
+    "gene": "CSNK2A2",
+    "n_variants": 228,
+    "n_plof": 7,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 86,
+        "mean_sd": 0.0383,
+        "se_sd": 0.0193,
+        "mean_cm": 0.31,
+        "sum_mac": 2224
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 32,
+        "mean_sd": -0.1475,
+        "se_sd": 0.0988,
+        "mean_cm": -1.18,
+        "sum_mac": 85
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 42,
+        "mean_sd": -0.2096,
+        "se_sd": 0.0831,
+        "mean_cm": -1.68,
+        "sum_mac": 120
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 59,
+        "mean_sd": -0.2487,
+        "se_sd": 0.0603,
+        "mean_cm": -1.99,
+        "sum_mac": 226
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 7,
+        "mean_sd": -0.1434,
+        "se_sd": 0.2089,
+        "mean_cm": -1.15,
+        "sum_mac": 19
+      }
+    ],
+    "top_variant_z": -4.54,
+    "top_variant_mac": 1,
+    "bf_loo1_max_axis": 4.45
+  },
+  "HP1BP3": {
+    "gene": "HP1BP3",
+    "n_variants": 489,
+    "n_plof": 47,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 316,
+        "mean_sd": 0.0021,
+        "se_sd": 0.0154,
+        "mean_cm": 0.02,
+        "sum_mac": 3450
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 22,
+        "mean_sd": -0.1775,
+        "se_sd": 0.1123,
+        "mean_cm": -1.42,
+        "sum_mac": 65
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 47,
+        "mean_sd": -0.0386,
+        "se_sd": 0.0543,
+        "mean_cm": -0.31,
+        "sum_mac": 278
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 38,
+        "mean_sd": -0.5537,
+        "se_sd": 0.0934,
+        "mean_cm": -4.43,
+        "sum_mac": 94
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 47,
+        "mean_sd": -0.0436,
+        "se_sd": 0.0871,
+        "mean_cm": -0.35,
+        "sum_mac": 108
+      }
+    ],
+    "top_variant_z": -3.38,
+    "top_variant_mac": 6,
+    "bf_loo1_max_axis": 3.86
+  },
+  "TLK2": {
+    "gene": "TLK2",
+    "n_variants": 312,
+    "n_plof": 9,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 174,
+        "mean_sd": -0.0018,
+        "se_sd": 0.0194,
+        "mean_cm": -0.01,
+        "sum_mac": 2193
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 25,
+        "mean_sd": -0.0858,
+        "se_sd": 0.098,
+        "mean_cm": -0.69,
+        "sum_mac": 86
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 33,
+        "mean_sd": -0.0023,
+        "se_sd": 0.0641,
+        "mean_cm": -0.02,
+        "sum_mac": 201
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 67,
+        "mean_sd": -0.4392,
+        "se_sd": 0.08,
+        "mean_cm": -3.51,
+        "sum_mac": 129
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 9,
+        "mean_sd": -0.4851,
+        "se_sd": 0.2204,
+        "mean_cm": -3.88,
+        "sum_mac": 17
+      }
+    ],
+    "top_variant_z": -4.21,
+    "top_variant_mac": 30,
+    "bf_loo1_max_axis": 4.08
+  },
+  "USP51": {
+    "gene": "USP51",
+    "n_variants": 426,
+    "n_plof": 20,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 332,
+        "mean_sd": -0.0285,
+        "se_sd": 0.0109,
+        "mean_cm": -0.23,
+        "sum_mac": 3372
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 14,
+        "mean_sd": -0.1879,
+        "se_sd": 0.1185,
+        "mean_cm": -1.5,
+        "sum_mac": 35
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 12,
+        "mean_sd": 0.1531,
+        "se_sd": 0.1404,
+        "mean_cm": 1.22,
+        "sum_mac": 21
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 33,
+        "mean_sd": 0.0647,
+        "se_sd": 0.0711,
+        "mean_cm": 0.52,
+        "sum_mac": 80
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 20,
+        "mean_sd": 0.5185,
+        "se_sd": 0.1096,
+        "mean_cm": 4.15,
+        "sum_mac": 27
+      }
+    ],
+    "top_variant_z": -3.63,
+    "top_variant_mac": 412,
+    "bf_loo1_max_axis": 4.18
+  },
+  "COLGALT1": {
+    "gene": "COLGALT1",
+    "n_variants": 830,
+    "n_plof": 74,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 392,
+        "mean_sd": -0.0069,
+        "se_sd": 0.0113,
+        "mean_cm": -0.06,
+        "sum_mac": 6513
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 99,
+        "mean_sd": -0.0007,
+        "se_sd": 0.0211,
+        "mean_cm": -0.01,
+        "sum_mac": 1848
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 93,
+        "mean_sd": 0.0325,
+        "se_sd": 0.0183,
+        "mean_cm": 0.26,
+        "sum_mac": 2461
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 151,
+        "mean_sd": 0.1185,
+        "se_sd": 0.0247,
+        "mean_cm": 0.95,
+        "sum_mac": 1360
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 74,
+        "mean_sd": 0.1813,
+        "se_sd": 0.0505,
+        "mean_cm": 1.45,
+        "sum_mac": 325
+      }
+    ],
+    "top_variant_z": 3.31,
+    "top_variant_mac": 22,
+    "bf_loo1_max_axis": 2.72
+  },
+  "USP14": {
+    "gene": "USP14",
+    "n_variants": 442,
+    "n_plof": 52,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 185,
+        "mean_sd": 0.0086,
+        "se_sd": 0.0192,
+        "mean_cm": 0.07,
+        "sum_mac": 2252
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 39,
+        "mean_sd": -0.0435,
+        "se_sd": 0.0462,
+        "mean_cm": -0.35,
+        "sum_mac": 390
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 47,
+        "mean_sd": -0.0501,
+        "se_sd": 0.0416,
+        "mean_cm": -0.4,
+        "sum_mac": 476
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 108,
+        "mean_sd": -0.2497,
+        "se_sd": 0.05,
+        "mean_cm": -2.0,
+        "sum_mac": 333
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 52,
+        "mean_sd": -0.1299,
+        "se_sd": 0.0921,
+        "mean_cm": -1.04,
+        "sum_mac": 98
+      }
+    ],
+    "top_variant_z": -3.54,
+    "top_variant_mac": 1,
+    "bf_loo1_max_axis": 3.79
+  },
+  "ZYG11B": {
+    "gene": "ZYG11B",
+    "n_variants": 507,
+    "n_plof": 50,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 229,
+        "mean_sd": 0.0269,
+        "se_sd": 0.0212,
+        "mean_cm": 0.22,
+        "sum_mac": 1826
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 49,
+        "mean_sd": -0.0183,
+        "se_sd": 0.0584,
+        "mean_cm": -0.15,
+        "sum_mac": 240
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 64,
+        "mean_sd": -0.0064,
+        "se_sd": 0.055,
+        "mean_cm": -0.05,
+        "sum_mac": 269
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 108,
+        "mean_sd": -0.1796,
+        "se_sd": 0.0577,
+        "mean_cm": -1.44,
+        "sum_mac": 246
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 50,
+        "mean_sd": -0.3661,
+        "se_sd": 0.0919,
+        "mean_cm": -2.93,
+        "sum_mac": 97
+      }
+    ],
+    "top_variant_z": -3.99,
+    "top_variant_mac": 1,
+    "bf_loo1_max_axis": 2.48
+  },
+  "RFLNA": {
+    "gene": "RFLNA",
+    "n_variants": 265,
+    "n_plof": 29,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 176,
+        "mean_sd": 0.0009,
+        "se_sd": 0.0126,
+        "mean_cm": 0.01,
+        "sum_mac": 5162
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 29,
+        "mean_sd": -0.0247,
+        "se_sd": 0.0266,
+        "mean_cm": -0.2,
+        "sum_mac": 1179
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 13,
+        "mean_sd": 0.1751,
+        "se_sd": 0.1046,
+        "mean_cm": 1.4,
+        "sum_mac": 75
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 9,
+        "mean_sd": 0.2789,
+        "se_sd": 0.2339,
+        "mean_cm": 2.23,
+        "sum_mac": 15
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 29,
+        "mean_sd": -0.5499,
+        "se_sd": 0.116,
+        "mean_cm": -4.4,
+        "sum_mac": 61
+      }
+    ],
+    "top_variant_z": -3.19,
+    "top_variant_mac": 11,
+    "bf_loo1_max_axis": 3.95
+  },
+  "ALKBH5": {
+    "gene": "ALKBH5",
+    "n_variants": 376,
+    "n_plof": 10,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 195,
+        "mean_sd": 0.0262,
+        "se_sd": 0.0216,
+        "mean_cm": 0.21,
+        "sum_mac": 1769
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 34,
+        "mean_sd": -0.0892,
+        "se_sd": 0.0691,
+        "mean_cm": -0.71,
+        "sum_mac": 173
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 33,
+        "mean_sd": -0.0996,
+        "se_sd": 0.0483,
+        "mean_cm": -0.8,
+        "sum_mac": 355
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 41,
+        "mean_sd": -0.2542,
+        "se_sd": 0.0551,
+        "mean_cm": -2.03,
+        "sum_mac": 272
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 10,
+        "mean_sd": 0.1879,
+        "se_sd": 0.2085,
+        "mean_cm": 1.5,
+        "sum_mac": 19
+      }
+    ],
+    "top_variant_z": -3.94,
+    "top_variant_mac": 2,
+    "bf_loo1_max_axis": 3.46
+  },
+  "KBTBD2": {
+    "gene": "KBTBD2",
+    "n_variants": 516,
+    "n_plof": 38,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 304,
+        "mean_sd": -0.0027,
+        "se_sd": 0.0165,
+        "mean_cm": -0.02,
+        "sum_mac": 3025
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 63,
+        "mean_sd": -0.0247,
+        "se_sd": 0.0425,
+        "mean_cm": -0.2,
+        "sum_mac": 458
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 60,
+        "mean_sd": -0.1414,
+        "se_sd": 0.041,
+        "mean_cm": -1.13,
+        "sum_mac": 490
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 42,
+        "mean_sd": -0.1805,
+        "se_sd": 0.0862,
+        "mean_cm": -1.44,
+        "sum_mac": 111
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 38,
+        "mean_sd": -0.456,
+        "se_sd": 0.1028,
+        "mean_cm": -3.65,
+        "sum_mac": 78
+      }
+    ],
+    "top_variant_z": -3.09,
+    "top_variant_mac": 15,
+    "bf_loo1_max_axis": 2.92
+  },
+  "PTP4A2": {
+    "gene": "PTP4A2",
+    "n_variants": 100,
+    "n_plof": 3,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 50,
+        "mean_sd": -0.0815,
+        "se_sd": 0.0452,
+        "mean_cm": -0.65,
+        "sum_mac": 401
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 12,
+        "mean_sd": -0.0338,
+        "se_sd": 0.0616,
+        "mean_cm": -0.27,
+        "sum_mac": 212
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 12,
+        "mean_sd": -0.1905,
+        "se_sd": 0.16,
+        "mean_cm": -1.52,
+        "sum_mac": 32
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 21,
+        "mean_sd": -0.4771,
+        "se_sd": 0.1098,
+        "mean_cm": -3.82,
+        "sum_mac": 68
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 3,
+        "mean_sd": 0.0199,
+        "se_sd": 0.1114,
+        "mean_cm": 0.16,
+        "sum_mac": 66
+      }
+    ],
+    "top_variant_z": -3.34,
+    "top_variant_mac": 3,
+    "bf_loo1_max_axis": 1.97
+  },
+  "SETDB1": {
+    "gene": "SETDB1",
+    "n_variants": 980,
+    "n_plof": 59,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 569,
+        "mean_sd": -0.0143,
+        "se_sd": 0.0109,
+        "mean_cm": -0.11,
+        "sum_mac": 6840
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 78,
+        "mean_sd": 0.0231,
+        "se_sd": 0.04,
+        "mean_cm": 0.18,
+        "sum_mac": 514
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 91,
+        "mean_sd": 0.0289,
+        "se_sd": 0.0284,
+        "mean_cm": 0.23,
+        "sum_mac": 1015
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 165,
+        "mean_sd": 0.0168,
+        "se_sd": 0.0352,
+        "mean_cm": 0.13,
+        "sum_mac": 663
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 59,
+        "mean_sd": -0.4419,
+        "se_sd": 0.0914,
+        "mean_cm": -3.54,
+        "sum_mac": 98
+      }
+    ],
+    "top_variant_z": -3.45,
+    "top_variant_mac": 1,
+    "bf_loo1_max_axis": 3.97
+  },
+  "MMP14": {
+    "gene": "MMP14",
+    "n_variants": 574,
+    "n_plof": 30,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 284,
+        "mean_sd": -0.0102,
+        "se_sd": 0.0105,
+        "mean_cm": -0.08,
+        "sum_mac": 7570
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 61,
+        "mean_sd": -0.0217,
+        "se_sd": 0.0347,
+        "mean_cm": -0.17,
+        "sum_mac": 690
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 81,
+        "mean_sd": 0.0103,
+        "se_sd": 0.0237,
+        "mean_cm": 0.08,
+        "sum_mac": 1479
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 101,
+        "mean_sd": -0.1053,
+        "se_sd": 0.0295,
+        "mean_cm": -0.84,
+        "sum_mac": 952
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 30,
+        "mean_sd": -0.3843,
+        "se_sd": 0.0925,
+        "mean_cm": -3.07,
+        "sum_mac": 97
+      }
+    ],
+    "top_variant_z": -3.72,
+    "top_variant_mac": 2,
+    "bf_loo1_max_axis": 1.77
+  },
+  "ZNF331": {
+    "gene": "ZNF331",
+    "n_variants": 373,
+    "n_plof": 15,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 227,
+        "mean_sd": 0.0165,
+        "se_sd": 0.0147,
+        "mean_cm": 0.13,
+        "sum_mac": 3828
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 49,
+        "mean_sd": -0.0585,
+        "se_sd": 0.0645,
+        "mean_cm": -0.47,
+        "sum_mac": 199
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 48,
+        "mean_sd": -0.1512,
+        "se_sd": 0.0828,
+        "mean_cm": -1.21,
+        "sum_mac": 121
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 27,
+        "mean_sd": -0.2851,
+        "se_sd": 0.0965,
+        "mean_cm": -2.28,
+        "sum_mac": 89
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 15,
+        "mean_sd": -0.3602,
+        "se_sd": 0.1175,
+        "mean_cm": -2.88,
+        "sum_mac": 60
+      }
+    ],
+    "top_variant_z": 4.64,
+    "top_variant_mac": 1,
+    "bf_loo1_max_axis": 2.24
+  },
+  "TMF1": {
+    "gene": "TMF1",
+    "n_variants": 1125,
+    "n_plof": 90,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 779,
+        "mean_sd": 0.0187,
+        "se_sd": 0.0092,
+        "mean_cm": 0.15,
+        "sum_mac": 9773
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 95,
+        "mean_sd": 0.0034,
+        "se_sd": 0.0349,
+        "mean_cm": 0.03,
+        "sum_mac": 673
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 82,
+        "mean_sd": 0.0241,
+        "se_sd": 0.0295,
+        "mean_cm": 0.19,
+        "sum_mac": 947
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 60,
+        "mean_sd": -0.052,
+        "se_sd": 0.0429,
+        "mean_cm": -0.42,
+        "sum_mac": 448
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 90,
+        "mean_sd": -0.2485,
+        "se_sd": 0.0568,
+        "mean_cm": -1.99,
+        "sum_mac": 255
+      }
+    ],
+    "top_variant_z": -3.23,
+    "top_variant_mac": 40,
+    "bf_loo1_max_axis": 3.62
+  },
+  "FSTL1": {
+    "gene": "FSTL1",
+    "n_variants": 339,
+    "n_plof": 38,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 167,
+        "mean_sd": 0.005,
+        "se_sd": 0.0141,
+        "mean_cm": 0.04,
+        "sum_mac": 4114
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 29,
+        "mean_sd": -0.0617,
+        "se_sd": 0.0471,
+        "mean_cm": -0.49,
+        "sum_mac": 372
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 40,
+        "mean_sd": 0.0542,
+        "se_sd": 0.0439,
+        "mean_cm": 0.43,
+        "sum_mac": 424
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 54,
+        "mean_sd": 0.0095,
+        "se_sd": 0.048,
+        "mean_cm": 0.08,
+        "sum_mac": 357
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 38,
+        "mean_sd": 0.3859,
+        "se_sd": 0.0828,
+        "mean_cm": 3.09,
+        "sum_mac": 120
+      }
+    ],
+    "top_variant_z": 4.07,
+    "top_variant_mac": 40,
+    "bf_loo1_max_axis": 0.91
+  },
+  "FRY": {
+    "gene": "FRY",
+    "n_variants": 2581,
+    "n_plof": 205,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 1408,
+        "mean_sd": -0.0008,
+        "se_sd": 0.0065,
+        "mean_cm": -0.01,
+        "sum_mac": 19684
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 275,
+        "mean_sd": 0.0072,
+        "se_sd": 0.0234,
+        "mean_cm": 0.06,
+        "sum_mac": 1518
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 329,
+        "mean_sd": 0.0186,
+        "se_sd": 0.0234,
+        "mean_cm": 0.15,
+        "sum_mac": 1519
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 334,
+        "mean_sd": -0.0672,
+        "se_sd": 0.0184,
+        "mean_cm": -0.54,
+        "sum_mac": 2446
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 205,
+        "mean_sd": -0.1786,
+        "se_sd": 0.0368,
+        "mean_cm": -1.43,
+        "sum_mac": 615
+      }
+    ],
+    "top_variant_z": 4.18,
+    "top_variant_mac": 5,
+    "bf_loo1_max_axis": 3.51
+  },
+  "FNBP4": {
+    "gene": "FNBP4",
+    "n_variants": 1038,
+    "n_plof": 53,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 669,
+        "mean_sd": -0.0039,
+        "se_sd": 0.0108,
+        "mean_cm": -0.03,
+        "sum_mac": 7101
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 83,
+        "mean_sd": -0.0201,
+        "se_sd": 0.0331,
+        "mean_cm": -0.16,
+        "sum_mac": 755
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 92,
+        "mean_sd": 0.0437,
+        "se_sd": 0.0294,
+        "mean_cm": 0.35,
+        "sum_mac": 953
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 92,
+        "mean_sd": 0.0722,
+        "se_sd": 0.0416,
+        "mean_cm": 0.58,
+        "sum_mac": 479
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 53,
+        "mean_sd": -0.2729,
+        "se_sd": 0.0578,
+        "mean_cm": -2.18,
+        "sum_mac": 249
+      }
+    ],
+    "top_variant_z": -3.99,
+    "top_variant_mac": 156,
+    "bf_loo1_max_axis": 0.6
+  },
+  "ZNF484": {
+    "gene": "ZNF484",
+    "n_variants": 805,
+    "n_plof": 89,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 426,
+        "mean_sd": -0.0136,
+        "se_sd": 0.0103,
+        "mean_cm": -0.11,
+        "sum_mac": 7740
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 53,
+        "mean_sd": -0.0187,
+        "se_sd": 0.0347,
+        "mean_cm": -0.15,
+        "sum_mac": 687
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 94,
+        "mean_sd": 0.0267,
+        "se_sd": 0.0346,
+        "mean_cm": 0.21,
+        "sum_mac": 688
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 129,
+        "mean_sd": 0.1167,
+        "se_sd": 0.0261,
+        "mean_cm": 0.93,
+        "sum_mac": 1210
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 89,
+        "mean_sd": 0.1193,
+        "se_sd": 0.0337,
+        "mean_cm": 0.95,
+        "sum_mac": 725
+      }
+    ],
+    "top_variant_z": -3.6,
+    "top_variant_mac": 1,
+    "bf_loo1_max_axis": 1.89
+  },
+  "MON2": {
+    "gene": "MON2",
+    "n_variants": 1503,
+    "n_plof": 135,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 634,
+        "mean_sd": -0.0032,
+        "se_sd": 0.0096,
+        "mean_cm": -0.03,
+        "sum_mac": 8888
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 159,
+        "mean_sd": 0.0499,
+        "se_sd": 0.031,
+        "mean_cm": 0.4,
+        "sum_mac": 852
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 197,
+        "mean_sd": -0.0339,
+        "se_sd": 0.029,
+        "mean_cm": -0.27,
+        "sum_mac": 976
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 357,
+        "mean_sd": -0.015,
+        "se_sd": 0.0181,
+        "mean_cm": -0.12,
+        "sum_mac": 2495
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 135,
+        "mean_sd": -0.2159,
+        "se_sd": 0.0455,
+        "mean_cm": -1.73,
+        "sum_mac": 397
+      }
+    ],
+    "top_variant_z": -4.67,
+    "top_variant_mac": 1,
+    "bf_loo1_max_axis": 3.52
+  },
+  "GAB1": {
+    "gene": "GAB1",
+    "n_variants": 626,
+    "n_plof": 34,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 387,
+        "mean_sd": 0.0208,
+        "se_sd": 0.0128,
+        "mean_cm": 0.17,
+        "sum_mac": 4987
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 65,
+        "mean_sd": -0.0333,
+        "se_sd": 0.0409,
+        "mean_cm": -0.27,
+        "sum_mac": 494
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 52,
+        "mean_sd": -0.0956,
+        "se_sd": 0.0522,
+        "mean_cm": -0.76,
+        "sum_mac": 302
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 82,
+        "mean_sd": -0.1752,
+        "se_sd": 0.0513,
+        "mean_cm": -1.4,
+        "sum_mac": 313
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 34,
+        "mean_sd": -0.2314,
+        "se_sd": 0.0877,
+        "mean_cm": -1.85,
+        "sum_mac": 107
+      }
+    ],
+    "top_variant_z": -3.79,
+    "top_variant_mac": 1,
+    "bf_loo1_max_axis": 2.55
+  },
+  "BCL9L": {
+    "gene": "BCL9L",
+    "n_variants": 1775,
+    "n_plof": 37,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 1135,
+        "mean_sd": 0.0009,
+        "se_sd": 0.0066,
+        "mean_cm": 0.01,
+        "sum_mac": 19147
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 219,
+        "mean_sd": 0.0146,
+        "se_sd": 0.0201,
+        "mean_cm": 0.12,
+        "sum_mac": 2053
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 194,
+        "mean_sd": 0.0664,
+        "se_sd": 0.0237,
+        "mean_cm": 0.53,
+        "sum_mac": 1477
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 156,
+        "mean_sd": -0.0044,
+        "se_sd": 0.0283,
+        "mean_cm": -0.04,
+        "sum_mac": 1030
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 37,
+        "mean_sd": -0.4456,
+        "se_sd": 0.0998,
+        "mean_cm": -3.56,
+        "sum_mac": 83
+      }
+    ],
+    "top_variant_z": -4.27,
+    "top_variant_mac": 4,
+    "bf_loo1_max_axis": 3.58
+  },
+  "KMT2A": {
+    "gene": "KMT2A",
+    "n_variants": 2896,
+    "n_plof": 14,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 1946,
+        "mean_sd": -0.0003,
+        "se_sd": 0.0056,
+        "mean_cm": -0.0,
+        "sum_mac": 26369
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 266,
+        "mean_sd": -0.0201,
+        "se_sd": 0.0227,
+        "mean_cm": -0.16,
+        "sum_mac": 1595
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 274,
+        "mean_sd": -0.0308,
+        "se_sd": 0.0256,
+        "mean_cm": -0.25,
+        "sum_mac": 1256
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 311,
+        "mean_sd": -0.1121,
+        "se_sd": 0.0241,
+        "mean_cm": -0.9,
+        "sum_mac": 1417
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 14,
+        "mean_sd": -0.1158,
+        "se_sd": 0.0533,
+        "mean_cm": -0.93,
+        "sum_mac": 291
+      }
+    ],
+    "top_variant_z": -4.8,
+    "top_variant_mac": 41,
+    "bf_loo1_max_axis": 2.11
+  },
+  "GAREM1": {
+    "gene": "GAREM1",
+    "n_variants": 900,
+    "n_plof": 49,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 506,
+        "mean_sd": 0.0075,
+        "se_sd": 0.0103,
+        "mean_cm": 0.06,
+        "sum_mac": 7782
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 71,
+        "mean_sd": -0.0164,
+        "se_sd": 0.0505,
+        "mean_cm": -0.13,
+        "sum_mac": 326
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 94,
+        "mean_sd": -0.0808,
+        "se_sd": 0.0382,
+        "mean_cm": -0.65,
+        "sum_mac": 571
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 162,
+        "mean_sd": -0.1536,
+        "se_sd": 0.0397,
+        "mean_cm": -1.23,
+        "sum_mac": 527
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 49,
+        "mean_sd": -0.2024,
+        "se_sd": 0.0931,
+        "mean_cm": -1.62,
+        "sum_mac": 96
+      }
+    ],
+    "top_variant_z": 3.46,
+    "top_variant_mac": 8,
+    "bf_loo1_max_axis": 2.77
+  },
+  "PUS7": {
+    "gene": "PUS7",
+    "n_variants": 726,
+    "n_plof": 96,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 343,
+        "mean_sd": -0.004,
+        "se_sd": 0.0142,
+        "mean_cm": -0.03,
+        "sum_mac": 4066
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 55,
+        "mean_sd": -0.0383,
+        "se_sd": 0.0554,
+        "mean_cm": -0.31,
+        "sum_mac": 269
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 77,
+        "mean_sd": 0.0345,
+        "se_sd": 0.0497,
+        "mean_cm": 0.28,
+        "sum_mac": 336
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 143,
+        "mean_sd": -0.1511,
+        "se_sd": 0.0325,
+        "mean_cm": -1.21,
+        "sum_mac": 781
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 96,
+        "mean_sd": -0.1571,
+        "se_sd": 0.0444,
+        "mean_cm": -1.26,
+        "sum_mac": 419
+      }
+    ],
+    "top_variant_z": -3.54,
+    "top_variant_mac": 1,
+    "bf_loo1_max_axis": 1.88
+  },
+  "GDF11": {
+    "gene": "GDF11",
+    "n_variants": 388,
+    "n_plof": 15,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 182,
+        "mean_sd": -0.0011,
+        "se_sd": 0.0245,
+        "mean_cm": -0.01,
+        "sum_mac": 1377
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 32,
+        "mean_sd": 0.2263,
+        "se_sd": 0.0884,
+        "mean_cm": 1.81,
+        "sum_mac": 105
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 55,
+        "mean_sd": 0.1032,
+        "se_sd": 0.0634,
+        "mean_cm": 0.83,
+        "sum_mac": 204
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 72,
+        "mean_sd": 0.1768,
+        "se_sd": 0.0587,
+        "mean_cm": 1.41,
+        "sum_mac": 238
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 15,
+        "mean_sd": 0.8632,
+        "se_sd": 0.2197,
+        "mean_cm": 6.91,
+        "sum_mac": 17
+      }
+    ],
+    "top_variant_z": 3.08,
+    "top_variant_mac": 3,
+    "bf_loo1_max_axis": 2.16
+  },
+  "RER1": {
+    "gene": "RER1",
+    "n_variants": 165,
+    "n_plof": 19,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 61,
+        "mean_sd": -0.0166,
+        "se_sd": 0.0377,
+        "mean_cm": -0.13,
+        "sum_mac": 578
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 19,
+        "mean_sd": 0.0951,
+        "se_sd": 0.0776,
+        "mean_cm": 0.76,
+        "sum_mac": 136
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 15,
+        "mean_sd": -0.326,
+        "se_sd": 0.1711,
+        "mean_cm": -2.61,
+        "sum_mac": 28
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 49,
+        "mean_sd": -0.335,
+        "se_sd": 0.0841,
+        "mean_cm": -2.68,
+        "sum_mac": 116
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 19,
+        "mean_sd": -0.5394,
+        "se_sd": 0.1711,
+        "mean_cm": -4.32,
+        "sum_mac": 28
+      }
+    ],
+    "top_variant_z": -2.92,
+    "top_variant_mac": 1,
+    "bf_loo1_max_axis": 1.88
+  },
+  "XKR6": {
+    "gene": "XKR6",
+    "n_variants": 798,
+    "n_plof": 28,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 484,
+        "mean_sd": -0.0164,
+        "se_sd": 0.0129,
+        "mean_cm": -0.13,
+        "sum_mac": 4992
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 77,
+        "mean_sd": -0.002,
+        "se_sd": 0.0375,
+        "mean_cm": -0.02,
+        "sum_mac": 588
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 82,
+        "mean_sd": -0.0614,
+        "se_sd": 0.0436,
+        "mean_cm": -0.49,
+        "sum_mac": 435
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 97,
+        "mean_sd": -0.0684,
+        "se_sd": 0.0503,
+        "mean_cm": -0.55,
+        "sum_mac": 326
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 28,
+        "mean_sd": -0.5383,
+        "se_sd": 0.1164,
+        "mean_cm": -4.31,
+        "sum_mac": 61
+      }
+    ],
+    "top_variant_z": 3.54,
+    "top_variant_mac": 2,
+    "bf_loo1_max_axis": 3.35
+  },
+  "SASH1": {
+    "gene": "SASH1",
+    "n_variants": 1339,
+    "n_plof": 80,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 759,
+        "mean_sd": 0.0005,
+        "se_sd": 0.0072,
+        "mean_cm": 0.0,
+        "sum_mac": 15921
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 102,
+        "mean_sd": -0.0077,
+        "se_sd": 0.0212,
+        "mean_cm": -0.06,
+        "sum_mac": 1816
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 117,
+        "mean_sd": -0.0318,
+        "se_sd": 0.0241,
+        "mean_cm": -0.25,
+        "sum_mac": 1408
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 219,
+        "mean_sd": 0.0039,
+        "se_sd": 0.0219,
+        "mean_cm": 0.03,
+        "sum_mac": 1697
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 80,
+        "mean_sd": -0.273,
+        "se_sd": 0.0615,
+        "mean_cm": -2.18,
+        "sum_mac": 215
+      }
+    ],
+    "top_variant_z": 3.79,
+    "top_variant_mac": 10,
+    "bf_loo1_max_axis": 3.19
+  },
+  "TET2": {
+    "gene": "TET2",
+    "n_variants": 2799,
+    "n_plof": 743,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 1508,
+        "mean_sd": 0.0091,
+        "se_sd": 0.0068,
+        "mean_cm": 0.07,
+        "sum_mac": 17616
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 94,
+        "mean_sd": 0.011,
+        "se_sd": 0.0278,
+        "mean_cm": 0.09,
+        "sum_mac": 1063
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 103,
+        "mean_sd": 0.0612,
+        "se_sd": 0.0369,
+        "mean_cm": 0.49,
+        "sum_mac": 604
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 291,
+        "mean_sd": 0.1237,
+        "se_sd": 0.0243,
+        "mean_cm": 0.99,
+        "sum_mac": 1388
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 743,
+        "mean_sd": 0.0307,
+        "se_sd": 0.021,
+        "mean_cm": 0.25,
+        "sum_mac": 1857
+      }
+    ],
+    "top_variant_z": -4.34,
+    "top_variant_mac": 1,
+    "bf_loo1_max_axis": 3.19
+  },
+  "MEX3B": {
+    "gene": "MEX3B",
+    "n_variants": 825,
+    "n_plof": 41,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 369,
+        "mean_sd": 0.016,
+        "se_sd": 0.0142,
+        "mean_cm": 0.13,
+        "sum_mac": 4084
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 81,
+        "mean_sd": 0.0047,
+        "se_sd": 0.0305,
+        "mean_cm": 0.04,
+        "sum_mac": 884
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 81,
+        "mean_sd": 0.048,
+        "se_sd": 0.0296,
+        "mean_cm": 0.38,
+        "sum_mac": 939
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 206,
+        "mean_sd": -0.0866,
+        "se_sd": 0.0331,
+        "mean_cm": -0.69,
+        "sum_mac": 749
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 41,
+        "mean_sd": -0.4577,
+        "se_sd": 0.1084,
+        "mean_cm": -3.66,
+        "sum_mac": 70
+      }
+    ],
+    "top_variant_z": -4.01,
+    "top_variant_mac": 3,
+    "bf_loo1_max_axis": 3.01
+  },
+  "PSMD13": {
+    "gene": "PSMD13",
+    "n_variants": 369,
+    "n_plof": 11,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 192,
+        "mean_sd": 0.0088,
+        "se_sd": 0.0161,
+        "mean_cm": 0.07,
+        "sum_mac": 3209
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 43,
+        "mean_sd": -0.0451,
+        "se_sd": 0.034,
+        "mean_cm": -0.36,
+        "sum_mac": 715
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 44,
+        "mean_sd": -0.1465,
+        "se_sd": 0.0458,
+        "mean_cm": -1.17,
+        "sum_mac": 395
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 78,
+        "mean_sd": -0.0336,
+        "se_sd": 0.0393,
+        "mean_cm": -0.27,
+        "sum_mac": 535
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 11,
+        "mean_sd": -0.8482,
+        "se_sd": 0.1856,
+        "mean_cm": -6.79,
+        "sum_mac": 24
+      }
+    ],
+    "top_variant_z": -3.69,
+    "top_variant_mac": 8,
+    "bf_loo1_max_axis": 1.14
+  },
+  "KCTD20": {
+    "gene": "KCTD20",
+    "n_variants": 441,
+    "n_plof": 61,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 172,
+        "mean_sd": -0.0141,
+        "se_sd": 0.0176,
+        "mean_cm": -0.11,
+        "sum_mac": 2630
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 28,
+        "mean_sd": -0.0256,
+        "se_sd": 0.0228,
+        "mean_cm": -0.2,
+        "sum_mac": 1570
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 38,
+        "mean_sd": -0.0015,
+        "se_sd": 0.0472,
+        "mean_cm": -0.01,
+        "sum_mac": 365
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 133,
+        "mean_sd": -0.1547,
+        "se_sd": 0.0313,
+        "mean_cm": -1.24,
+        "sum_mac": 830
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 61,
+        "mean_sd": -0.0497,
+        "se_sd": 0.0562,
+        "mean_cm": -0.4,
+        "sum_mac": 258
+      }
+    ],
+    "top_variant_z": -3.87,
+    "top_variant_mac": 47,
+    "bf_loo1_max_axis": 1.39
+  },
+  "CDKN1B": {
+    "gene": "CDKN1B",
+    "n_variants": 300,
+    "n_plof": 22,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 198,
+        "mean_sd": 0.0214,
+        "se_sd": 0.0137,
+        "mean_cm": 0.17,
+        "sum_mac": 4355
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 22,
+        "mean_sd": 0.0638,
+        "se_sd": 0.0591,
+        "mean_cm": 0.51,
+        "sum_mac": 233
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 20,
+        "mean_sd": -0.037,
+        "se_sd": 0.0506,
+        "mean_cm": -0.3,
+        "sum_mac": 321
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 29,
+        "mean_sd": 0.0207,
+        "se_sd": 0.0661,
+        "mean_cm": 0.17,
+        "sum_mac": 188
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 22,
+        "mean_sd": 0.691,
+        "se_sd": 0.1602,
+        "mean_cm": 5.53,
+        "sum_mac": 32
+      }
+    ],
+    "top_variant_z": 3.24,
+    "top_variant_mac": 5,
+    "bf_loo1_max_axis": 1.48
+  },
+  "DPY19L3": {
+    "gene": "DPY19L3",
+    "n_variants": 729,
+    "n_plof": 110,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 369,
+        "mean_sd": 0.011,
+        "se_sd": 0.0114,
+        "mean_cm": 0.09,
+        "sum_mac": 6337
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 70,
+        "mean_sd": 0.0387,
+        "se_sd": 0.0417,
+        "mean_cm": 0.31,
+        "sum_mac": 476
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 52,
+        "mean_sd": -0.0673,
+        "se_sd": 0.0649,
+        "mean_cm": -0.54,
+        "sum_mac": 197
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 112,
+        "mean_sd": 0.1994,
+        "se_sd": 0.0432,
+        "mean_cm": 1.6,
+        "sum_mac": 445
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 110,
+        "mean_sd": 0.0834,
+        "se_sd": 0.0369,
+        "mean_cm": 0.67,
+        "sum_mac": 608
+      }
+    ],
+    "top_variant_z": -3.26,
+    "top_variant_mac": 1,
+    "bf_loo1_max_axis": 1.55
+  },
+  "FOXM1": {
+    "gene": "FOXM1",
+    "n_variants": 838,
+    "n_plof": 53,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 607,
+        "mean_sd": 0.0071,
+        "se_sd": 0.0086,
+        "mean_cm": 0.06,
+        "sum_mac": 11082
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 60,
+        "mean_sd": -0.041,
+        "se_sd": 0.0301,
+        "mean_cm": -0.33,
+        "sum_mac": 908
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 41,
+        "mean_sd": -0.0991,
+        "se_sd": 0.0374,
+        "mean_cm": -0.79,
+        "sum_mac": 589
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 53,
+        "mean_sd": -0.1094,
+        "se_sd": 0.0642,
+        "mean_cm": -0.88,
+        "sum_mac": 199
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 53,
+        "mean_sd": -0.2745,
+        "se_sd": 0.0752,
+        "mean_cm": -2.2,
+        "sum_mac": 145
+      }
+    ],
+    "top_variant_z": -3.56,
+    "top_variant_mac": 30,
+    "bf_loo1_max_axis": 1.3
+  },
+  "SOCS2": {
+    "gene": "SOCS2",
+    "n_variants": 193,
+    "n_plof": 13,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 117,
+        "mean_sd": 0.0118,
+        "se_sd": 0.0251,
+        "mean_cm": 0.09,
+        "sum_mac": 1299
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 10,
+        "mean_sd": -0.0979,
+        "se_sd": 0.151,
+        "mean_cm": -0.78,
+        "sum_mac": 36
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 19,
+        "mean_sd": 0.2713,
+        "se_sd": 0.1141,
+        "mean_cm": 2.17,
+        "sum_mac": 63
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 33,
+        "mean_sd": 0.2723,
+        "se_sd": 0.1068,
+        "mean_cm": 2.18,
+        "sum_mac": 72
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 13,
+        "mean_sd": 0.804,
+        "se_sd": 0.2078,
+        "mean_cm": 6.43,
+        "sum_mac": 19
+      }
+    ],
+    "top_variant_z": 3.03,
+    "top_variant_mac": 1,
+    "bf_loo1_max_axis": 2.09
+  },
+  "BRI3": {
+    "gene": "BRI3",
+    "n_variants": 168,
+    "n_plof": 19,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 70,
+        "mean_sd": -0.1184,
+        "se_sd": 0.0428,
+        "mean_cm": -0.95,
+        "sum_mac": 444
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 16,
+        "mean_sd": 0.0903,
+        "se_sd": 0.1272,
+        "mean_cm": 0.72,
+        "sum_mac": 51
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 22,
+        "mean_sd": -0.1065,
+        "se_sd": 0.0578,
+        "mean_cm": -0.85,
+        "sum_mac": 247
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 32,
+        "mean_sd": -0.1385,
+        "se_sd": 0.0504,
+        "mean_cm": -1.11,
+        "sum_mac": 325
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 19,
+        "mean_sd": -0.0909,
+        "se_sd": 0.0979,
+        "mean_cm": -0.73,
+        "sum_mac": 86
+      }
+    ],
+    "top_variant_z": -3.29,
+    "top_variant_mac": 14,
+    "bf_loo1_max_axis": 2.38
+  },
+  "ICE1": {
+    "gene": "ICE1",
+    "n_variants": 2454,
+    "n_plof": 158,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 1812,
+        "mean_sd": 0.0007,
+        "se_sd": 0.0053,
+        "mean_cm": 0.01,
+        "sum_mac": 29470
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 157,
+        "mean_sd": 0.0868,
+        "se_sd": 0.0229,
+        "mean_cm": 0.69,
+        "sum_mac": 1565
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 155,
+        "mean_sd": 0.0209,
+        "se_sd": 0.0298,
+        "mean_cm": 0.17,
+        "sum_mac": 925
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 118,
+        "mean_sd": 0.175,
+        "se_sd": 0.0483,
+        "mean_cm": 1.4,
+        "sum_mac": 352
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 158,
+        "mean_sd": 0.3141,
+        "se_sd": 0.0513,
+        "mean_cm": 2.51,
+        "sum_mac": 313
+      }
+    ],
+    "top_variant_z": -3.8,
+    "top_variant_mac": 1,
+    "bf_loo1_max_axis": 6.51
+  },
+  "E2F7": {
+    "gene": "E2F7",
+    "n_variants": 885,
+    "n_plof": 63,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 646,
+        "mean_sd": 0.0029,
+        "se_sd": 0.0098,
+        "mean_cm": 0.02,
+        "sum_mac": 8495
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 43,
+        "mean_sd": -0.1319,
+        "se_sd": 0.0319,
+        "mean_cm": -1.06,
+        "sum_mac": 805
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 46,
+        "mean_sd": -0.1088,
+        "se_sd": 0.0663,
+        "mean_cm": -0.87,
+        "sum_mac": 187
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 68,
+        "mean_sd": -0.1654,
+        "se_sd": 0.0416,
+        "mean_cm": -1.32,
+        "sum_mac": 475
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 63,
+        "mean_sd": -0.3077,
+        "se_sd": 0.0758,
+        "mean_cm": -2.46,
+        "sum_mac": 143
+      }
+    ],
+    "top_variant_z": -5.59,
+    "top_variant_mac": 263,
+    "bf_loo1_max_axis": 3.09
+  },
+  "SOCS5": {
+    "gene": "SOCS5",
+    "n_variants": 623,
+    "n_plof": 73,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 300,
+        "mean_sd": 0.0061,
+        "se_sd": 0.0135,
+        "mean_cm": 0.05,
+        "sum_mac": 4519
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 52,
+        "mean_sd": -0.0102,
+        "se_sd": 0.0331,
+        "mean_cm": -0.08,
+        "sum_mac": 751
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 56,
+        "mean_sd": 0.013,
+        "se_sd": 0.0255,
+        "mean_cm": 0.1,
+        "sum_mac": 1258
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 131,
+        "mean_sd": 0.1942,
+        "se_sd": 0.0479,
+        "mean_cm": 1.55,
+        "sum_mac": 357
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 73,
+        "mean_sd": 0.3562,
+        "se_sd": 0.0623,
+        "mean_cm": 2.85,
+        "sum_mac": 211
+      }
+    ],
+    "top_variant_z": 3.84,
+    "top_variant_mac": 5,
+    "bf_loo1_max_axis": 5.33
+  },
+  "PHEX": {
+    "gene": "PHEX",
+    "n_variants": 422,
+    "n_plof": 23,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 243,
+        "mean_sd": 0.0131,
+        "se_sd": 0.0142,
+        "mean_cm": 0.1,
+        "sum_mac": 1904
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 61,
+        "mean_sd": 0.0322,
+        "se_sd": 0.0251,
+        "mean_cm": 0.26,
+        "sum_mac": 619
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 50,
+        "mean_sd": -0.0579,
+        "se_sd": 0.0292,
+        "mean_cm": -0.46,
+        "sum_mac": 476
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 42,
+        "mean_sd": -0.0074,
+        "se_sd": 0.0775,
+        "mean_cm": -0.06,
+        "sum_mac": 72
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 23,
+        "mean_sd": -0.8021,
+        "se_sd": 0.1328,
+        "mean_cm": -6.42,
+        "sum_mac": 32
+      }
+    ],
+    "top_variant_z": -3.85,
+    "top_variant_mac": 2,
+    "bf_loo1_max_axis": 6.89
+  },
+  "KDM3B": {
+    "gene": "KDM3B",
+    "n_variants": 1183,
+    "n_plof": 15,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 815,
+        "mean_sd": -0.0049,
+        "se_sd": 0.0086,
+        "mean_cm": -0.04,
+        "sum_mac": 11070
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 100,
+        "mean_sd": -0.066,
+        "se_sd": 0.0436,
+        "mean_cm": -0.53,
+        "sum_mac": 432
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 115,
+        "mean_sd": 0.0175,
+        "se_sd": 0.0279,
+        "mean_cm": 0.14,
+        "sum_mac": 1061
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 114,
+        "mean_sd": -0.1284,
+        "se_sd": 0.0502,
+        "mean_cm": -1.03,
+        "sum_mac": 326
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 15,
+        "mean_sd": -1.123,
+        "se_sd": 0.1979,
+        "mean_cm": -8.98,
+        "sum_mac": 21
+      }
+    ],
+    "top_variant_z": -3.66,
+    "top_variant_mac": 8,
+    "bf_loo1_max_axis": 5.52
+  },
+  "UBE2Z": {
+    "gene": "UBE2Z",
+    "n_variants": 343,
+    "n_plof": 19,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 148,
+        "mean_sd": -0.0026,
+        "se_sd": 0.0216,
+        "mean_cm": -0.02,
+        "sum_mac": 1776
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 28,
+        "mean_sd": -0.0627,
+        "se_sd": 0.0588,
+        "mean_cm": -0.5,
+        "sum_mac": 239
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 35,
+        "mean_sd": -0.1899,
+        "se_sd": 0.0823,
+        "mean_cm": -1.52,
+        "sum_mac": 122
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 94,
+        "mean_sd": -0.2897,
+        "se_sd": 0.0629,
+        "mean_cm": -2.32,
+        "sum_mac": 209
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 19,
+        "mean_sd": -0.5682,
+        "se_sd": 0.1749,
+        "mean_cm": -4.55,
+        "sum_mac": 27
+      }
+    ],
+    "top_variant_z": -4.15,
+    "top_variant_mac": 1,
+    "bf_loo1_max_axis": 4.67
+  },
+  "AKAP9": {
+    "gene": "AKAP9",
+    "n_variants": 4091,
+    "n_plof": 517,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 2735,
+        "mean_sd": 0.0102,
+        "se_sd": 0.0042,
+        "mean_cm": 0.08,
+        "sum_mac": 45899
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 324,
+        "mean_sd": -0.0344,
+        "se_sd": 0.0168,
+        "mean_cm": -0.27,
+        "sum_mac": 2928
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 259,
+        "mean_sd": -0.0011,
+        "se_sd": 0.0118,
+        "mean_cm": -0.01,
+        "sum_mac": 5957
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 173,
+        "mean_sd": 0.0074,
+        "se_sd": 0.0154,
+        "mean_cm": 0.06,
+        "sum_mac": 3482
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 517,
+        "mean_sd": -0.1333,
+        "se_sd": 0.0238,
+        "mean_cm": -1.07,
+        "sum_mac": 1460
+      }
+    ],
+    "top_variant_z": 4.11,
+    "top_variant_mac": 2,
+    "bf_loo1_max_axis": 5.93
+  },
+  "AKT1": {
+    "gene": "AKT1",
+    "n_variants": 346,
+    "n_plof": 28,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 154,
+        "mean_sd": -0.0152,
+        "se_sd": 0.0178,
+        "mean_cm": -0.12,
+        "sum_mac": 2618
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 36,
+        "mean_sd": -0.0139,
+        "se_sd": 0.0703,
+        "mean_cm": -0.11,
+        "sum_mac": 168
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 38,
+        "mean_sd": -0.1243,
+        "se_sd": 0.0572,
+        "mean_cm": -0.99,
+        "sum_mac": 254
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 79,
+        "mean_sd": -0.2607,
+        "se_sd": 0.0624,
+        "mean_cm": -2.09,
+        "sum_mac": 213
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 28,
+        "mean_sd": -0.581,
+        "se_sd": 0.1328,
+        "mean_cm": -4.65,
+        "sum_mac": 47
+      }
+    ],
+    "top_variant_z": -3.86,
+    "top_variant_mac": 20,
+    "bf_loo1_max_axis": 2.82
+  },
+  "SPIN4": {
+    "gene": "SPIN4",
+    "n_variants": 125,
+    "n_plof": 6,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 73,
+        "mean_sd": 0.0609,
+        "se_sd": 0.0302,
+        "mean_cm": 0.49,
+        "sum_mac": 456
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 15,
+        "mean_sd": -0.053,
+        "se_sd": 0.1404,
+        "mean_cm": -0.42,
+        "sum_mac": 27
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 12,
+        "mean_sd": 0.3342,
+        "se_sd": 0.0872,
+        "mean_cm": 2.67,
+        "sum_mac": 49
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 13,
+        "mean_sd": 0.4226,
+        "se_sd": 0.1287,
+        "mean_cm": 3.38,
+        "sum_mac": 20
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 6,
+        "mean_sd": 0.7665,
+        "se_sd": 0.2145,
+        "mean_cm": 6.13,
+        "sum_mac": 6
+      }
+    ],
+    "top_variant_z": 3.34,
+    "top_variant_mac": 1,
+    "bf_loo1_max_axis": 2.78
+  },
+  "DLC1": {
+    "gene": "DLC1",
+    "n_variants": 2250,
+    "n_plof": 93,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 1406,
+        "mean_sd": -0.0096,
+        "se_sd": 0.0061,
+        "mean_cm": -0.08,
+        "sum_mac": 22153
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 218,
+        "mean_sd": 0.0056,
+        "se_sd": 0.0221,
+        "mean_cm": 0.04,
+        "sum_mac": 1687
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 234,
+        "mean_sd": -0.0203,
+        "se_sd": 0.0242,
+        "mean_cm": -0.16,
+        "sum_mac": 1414
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 274,
+        "mean_sd": 0.0016,
+        "se_sd": 0.0209,
+        "mean_cm": 0.01,
+        "sum_mac": 1890
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 93,
+        "mean_sd": -0.359,
+        "se_sd": 0.0624,
+        "mean_cm": -2.87,
+        "sum_mac": 212
+      }
+    ],
+    "top_variant_z": 4.88,
+    "top_variant_mac": 3,
+    "bf_loo1_max_axis": 5.8
+  },
+  "WNT7A": {
+    "gene": "WNT7A",
+    "n_variants": 371,
+    "n_plof": 25,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 187,
+        "mean_sd": -0.0312,
+        "se_sd": 0.0183,
+        "mean_cm": -0.25,
+        "sum_mac": 2450
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 47,
+        "mean_sd": -0.0162,
+        "se_sd": 0.0416,
+        "mean_cm": -0.13,
+        "sum_mac": 475
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 46,
+        "mean_sd": -0.161,
+        "se_sd": 0.0466,
+        "mean_cm": -1.29,
+        "sum_mac": 378
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 64,
+        "mean_sd": -0.1803,
+        "se_sd": 0.0602,
+        "mean_cm": -1.44,
+        "sum_mac": 227
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 25,
+        "mean_sd": -0.6575,
+        "se_sd": 0.1258,
+        "mean_cm": -5.26,
+        "sum_mac": 52
+      }
+    ],
+    "top_variant_z": -3.67,
+    "top_variant_mac": 29,
+    "bf_loo1_max_axis": 4.1
+  },
+  "SLC38A4": {
+    "gene": "SLC38A4",
+    "n_variants": 460,
+    "n_plof": 25,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 276,
+        "mean_sd": -0.0001,
+        "se_sd": 0.0146,
+        "mean_cm": -0.0,
+        "sum_mac": 3873
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 40,
+        "mean_sd": 0.0837,
+        "se_sd": 0.0706,
+        "mean_cm": 0.67,
+        "sum_mac": 165
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 60,
+        "mean_sd": 0.0904,
+        "se_sd": 0.0539,
+        "mean_cm": 0.72,
+        "sum_mac": 283
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 56,
+        "mean_sd": 0.2938,
+        "se_sd": 0.0766,
+        "mean_cm": 2.35,
+        "sum_mac": 140
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 25,
+        "mean_sd": 0.4169,
+        "se_sd": 0.1068,
+        "mean_cm": 3.34,
+        "sum_mac": 72
+      }
+    ],
+    "top_variant_z": 3.15,
+    "top_variant_mac": 3,
+    "bf_loo1_max_axis": 2.65
+  },
+  "HMGXB4": {
+    "gene": "HMGXB4",
+    "n_variants": 617,
+    "n_plof": 58,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 364,
+        "mean_sd": -0.0144,
+        "se_sd": 0.0143,
+        "mean_cm": -0.12,
+        "sum_mac": 4060
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 50,
+        "mean_sd": 0.0058,
+        "se_sd": 0.0398,
+        "mean_cm": 0.05,
+        "sum_mac": 525
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 46,
+        "mean_sd": 0.0064,
+        "se_sd": 0.0448,
+        "mean_cm": 0.05,
+        "sum_mac": 415
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 73,
+        "mean_sd": -0.0356,
+        "se_sd": 0.039,
+        "mean_cm": -0.28,
+        "sum_mac": 546
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 58,
+        "mean_sd": -0.4243,
+        "se_sd": 0.0735,
+        "mean_cm": -3.39,
+        "sum_mac": 154
+      }
+    ],
+    "top_variant_z": -3.9,
+    "top_variant_mac": 1,
+    "bf_loo1_max_axis": 4.89
+  },
+  "CDC42BPA": {
+    "gene": "CDC42BPA",
+    "n_variants": 1675,
+    "n_plof": 160,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 842,
+        "mean_sd": -0.0084,
+        "se_sd": 0.0081,
+        "mean_cm": -0.07,
+        "sum_mac": 12420
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 176,
+        "mean_sd": -0.0346,
+        "se_sd": 0.0216,
+        "mean_cm": -0.28,
+        "sum_mac": 1762
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 201,
+        "mean_sd": 0.0017,
+        "se_sd": 0.0185,
+        "mean_cm": 0.01,
+        "sum_mac": 2397
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 245,
+        "mean_sd": 0.0003,
+        "se_sd": 0.0261,
+        "mean_cm": 0.0,
+        "sum_mac": 1205
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 160,
+        "mean_sd": -0.193,
+        "se_sd": 0.0327,
+        "mean_cm": -1.54,
+        "sum_mac": 768
+      }
+    ],
+    "top_variant_z": -5.61,
+    "top_variant_mac": 1,
+    "bf_loo1_max_axis": 4.74
+  },
+  "PTPN14": {
+    "gene": "PTPN14",
+    "n_variants": 1156,
+    "n_plof": 82,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 734,
+        "mean_sd": 0.0064,
+        "se_sd": 0.0073,
+        "mean_cm": 0.05,
+        "sum_mac": 15254
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 123,
+        "mean_sd": 0.0059,
+        "se_sd": 0.0188,
+        "mean_cm": 0.05,
+        "sum_mac": 2324
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 123,
+        "mean_sd": -0.0465,
+        "se_sd": 0.0308,
+        "mean_cm": -0.37,
+        "sum_mac": 864
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 74,
+        "mean_sd": -0.1428,
+        "se_sd": 0.0501,
+        "mean_cm": -1.14,
+        "sum_mac": 325
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 82,
+        "mean_sd": -0.3336,
+        "se_sd": 0.064,
+        "mean_cm": -2.67,
+        "sum_mac": 200
+      }
+    ],
+    "top_variant_z": -3.73,
+    "top_variant_mac": 42,
+    "bf_loo1_max_axis": 5.05
+  },
+  "WTIP": {
+    "gene": "WTIP",
+    "n_variants": 646,
+    "n_plof": 54,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 371,
+        "mean_sd": -0.0014,
+        "se_sd": 0.0134,
+        "mean_cm": -0.01,
+        "sum_mac": 4590
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 46,
+        "mean_sd": 0.0145,
+        "se_sd": 0.0326,
+        "mean_cm": 0.12,
+        "sum_mac": 782
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 60,
+        "mean_sd": 0.0117,
+        "se_sd": 0.0343,
+        "mean_cm": 0.09,
+        "sum_mac": 705
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 87,
+        "mean_sd": -0.0433,
+        "se_sd": 0.0386,
+        "mean_cm": -0.35,
+        "sum_mac": 557
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 54,
+        "mean_sd": -0.3201,
+        "se_sd": 0.0608,
+        "mean_cm": -2.56,
+        "sum_mac": 222
+      }
+    ],
+    "top_variant_z": 3.68,
+    "top_variant_mac": 8,
+    "bf_loo1_max_axis": 4.66
+  },
+  "NPPC": {
+    "gene": "NPPC",
+    "n_variants": 155,
+    "n_plof": 4,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 91,
+        "mean_sd": -0.0353,
+        "se_sd": 0.0251,
+        "mean_cm": -0.28,
+        "sum_mac": 1304
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 24,
+        "mean_sd": -0.0964,
+        "se_sd": 0.1105,
+        "mean_cm": -0.77,
+        "sum_mac": 67
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 13,
+        "mean_sd": -0.2371,
+        "se_sd": 0.0953,
+        "mean_cm": -1.9,
+        "sum_mac": 90
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 20,
+        "mean_sd": -0.4844,
+        "se_sd": 0.097,
+        "mean_cm": -3.88,
+        "sum_mac": 87
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 4,
+        "mean_sd": -0.5302,
+        "se_sd": 0.4522,
+        "mean_cm": -4.24,
+        "sum_mac": 4
+      }
+    ],
+    "top_variant_z": -3.7,
+    "top_variant_mac": 33,
+    "bf_loo1_max_axis": 2.55
+  },
+  "ZNF318": {
+    "gene": "ZNF318",
+    "n_variants": 2521,
+    "n_plof": 120,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 1821,
+        "mean_sd": -0.0055,
+        "se_sd": 0.0059,
+        "mean_cm": -0.04,
+        "sum_mac": 23587
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 243,
+        "mean_sd": 0.0136,
+        "se_sd": 0.0158,
+        "mean_cm": 0.11,
+        "sum_mac": 3255
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 159,
+        "mean_sd": 0.0317,
+        "se_sd": 0.0284,
+        "mean_cm": 0.25,
+        "sum_mac": 1005
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 100,
+        "mean_sd": 0.0433,
+        "se_sd": 0.0437,
+        "mean_cm": 0.35,
+        "sum_mac": 427
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 120,
+        "mean_sd": 0.2747,
+        "se_sd": 0.0508,
+        "mean_cm": 2.2,
+        "sum_mac": 315
+      }
+    ],
+    "top_variant_z": -4.31,
+    "top_variant_mac": 2,
+    "bf_loo1_max_axis": 5.35
+  },
+  "RNF40": {
+    "gene": "RNF40",
+    "n_variants": 970,
+    "n_plof": 69,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 464,
+        "mean_sd": 0.0016,
+        "se_sd": 0.0104,
+        "mean_cm": 0.01,
+        "sum_mac": 7734
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 112,
+        "mean_sd": 0.0161,
+        "se_sd": 0.0186,
+        "mean_cm": 0.13,
+        "sum_mac": 2425
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 122,
+        "mean_sd": -0.0297,
+        "se_sd": 0.0315,
+        "mean_cm": -0.24,
+        "sum_mac": 836
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 180,
+        "mean_sd": -0.0151,
+        "se_sd": 0.0352,
+        "mean_cm": -0.12,
+        "sum_mac": 670
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 69,
+        "mean_sd": -0.3199,
+        "se_sd": 0.0591,
+        "mean_cm": -2.56,
+        "sum_mac": 238
+      }
+    ],
+    "top_variant_z": -3.07,
+    "top_variant_mac": 4,
+    "bf_loo1_max_axis": 5.32
+  },
+  "BAZ1B": {
+    "gene": "BAZ1B",
+    "n_variants": 1173,
+    "n_plof": 34,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 750,
+        "mean_sd": -0.0133,
+        "se_sd": 0.01,
+        "mean_cm": -0.11,
+        "sum_mac": 8281
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 124,
+        "mean_sd": 0.0661,
+        "se_sd": 0.0337,
+        "mean_cm": 0.53,
+        "sum_mac": 724
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 128,
+        "mean_sd": -0.0531,
+        "se_sd": 0.0444,
+        "mean_cm": -0.42,
+        "sum_mac": 418
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 105,
+        "mean_sd": 0.0019,
+        "se_sd": 0.0518,
+        "mean_cm": 0.01,
+        "sum_mac": 307
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 34,
+        "mean_sd": -0.4612,
+        "se_sd": 0.0843,
+        "mean_cm": -3.69,
+        "sum_mac": 116
+      }
+    ],
+    "top_variant_z": -4.59,
+    "top_variant_mac": 13,
+    "bf_loo1_max_axis": 2.77
+  },
+  "ADAMTS17": {
+    "gene": "ADAMTS17",
+    "n_variants": 1665,
+    "n_plof": 173,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 926,
+        "mean_sd": -0.0374,
+        "se_sd": 0.0056,
+        "mean_cm": -0.3,
+        "sum_mac": 25812
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 171,
+        "mean_sd": -0.1262,
+        "se_sd": 0.0201,
+        "mean_cm": -1.01,
+        "sum_mac": 2047
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 143,
+        "mean_sd": -0.2063,
+        "se_sd": 0.0192,
+        "mean_cm": -1.65,
+        "sum_mac": 2228
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 212,
+        "mean_sd": -0.2478,
+        "se_sd": 0.0195,
+        "mean_cm": -1.98,
+        "sum_mac": 2160
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 173,
+        "mean_sd": -0.4944,
+        "se_sd": 0.0336,
+        "mean_cm": -3.96,
+        "sum_mac": 725
+      }
+    ],
+    "top_variant_z": -7.19,
+    "top_variant_mac": 910,
+    "bf_loo1_max_axis": 43.47
+  },
+  "ZFAT": {
+    "gene": "ZFAT",
+    "n_variants": 1239,
+    "n_plof": 71,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 736,
+        "mean_sd": 0.0876,
+        "se_sd": 0.0074,
+        "mean_cm": 0.7,
+        "sum_mac": 15026
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 104,
+        "mean_sd": 0.1862,
+        "se_sd": 0.0222,
+        "mean_cm": 1.49,
+        "sum_mac": 1686
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 119,
+        "mean_sd": 0.2603,
+        "se_sd": 0.0257,
+        "mean_cm": 2.08,
+        "sum_mac": 1255
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 191,
+        "mean_sd": 0.4758,
+        "se_sd": 0.0321,
+        "mean_cm": 3.81,
+        "sum_mac": 803
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 71,
+        "mean_sd": 0.3959,
+        "se_sd": 0.0492,
+        "mean_cm": 3.17,
+        "sum_mac": 342
+      }
+    ],
+    "top_variant_z": 9.29,
+    "top_variant_mac": 1185,
+    "bf_loo1_max_axis": 68.9
+  },
+  "LCORL": {
+    "gene": "LCORL",
+    "n_variants": 2049,
+    "n_plof": 109,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 148,
+        "mean_sd": -0.0231,
+        "se_sd": 0.0319,
+        "mean_cm": -0.18,
+        "sum_mac": 806
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 34,
+        "mean_sd": 0.0012,
+        "se_sd": 0.0335,
+        "mean_cm": 0.01,
+        "sum_mac": 734
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 31,
+        "mean_sd": 0.2284,
+        "se_sd": 0.0881,
+        "mean_cm": 1.83,
+        "sum_mac": 106
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 38,
+        "mean_sd": 0.0839,
+        "se_sd": 0.0996,
+        "mean_cm": 0.67,
+        "sum_mac": 83
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 109,
+        "mean_sd": 1.0966,
+        "se_sd": 0.0648,
+        "mean_cm": 8.77,
+        "sum_mac": 196
+      }
+    ],
+    "top_variant_z": 5.94,
+    "top_variant_mac": 10,
+    "bf_loo1_max_axis": 54.82
+  },
+  "SCUBE3": {
+    "gene": "SCUBE3",
+    "n_variants": 953,
+    "n_plof": 84,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 426,
+        "mean_sd": 0.0036,
+        "se_sd": 0.0083,
+        "mean_cm": 0.03,
+        "sum_mac": 12075
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 104,
+        "mean_sd": -0.0567,
+        "se_sd": 0.0238,
+        "mean_cm": -0.45,
+        "sum_mac": 1437
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 110,
+        "mean_sd": -0.2243,
+        "se_sd": 0.0252,
+        "mean_cm": -1.79,
+        "sum_mac": 1286
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 204,
+        "mean_sd": -0.2452,
+        "se_sd": 0.0241,
+        "mean_cm": -1.96,
+        "sum_mac": 1406
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 84,
+        "mean_sd": -0.8317,
+        "se_sd": 0.0672,
+        "mean_cm": -6.65,
+        "sum_mac": 180
+      }
+    ],
+    "top_variant_z": 5.83,
+    "top_variant_mac": 180,
+    "bf_loo1_max_axis": 45.81
+  },
+  "ADAMTS10": {
+    "gene": "ADAMTS10",
+    "n_variants": 1033,
+    "n_plof": 51,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 643,
+        "mean_sd": -0.0396,
+        "se_sd": 0.0083,
+        "mean_cm": -0.32,
+        "sum_mac": 12110
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 94,
+        "mean_sd": -0.1384,
+        "se_sd": 0.0256,
+        "mean_cm": -1.11,
+        "sum_mac": 1267
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 104,
+        "mean_sd": -0.0819,
+        "se_sd": 0.0194,
+        "mean_cm": -0.66,
+        "sum_mac": 2206
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 129,
+        "mean_sd": -0.5103,
+        "se_sd": 0.0421,
+        "mean_cm": -4.08,
+        "sum_mac": 468
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 51,
+        "mean_sd": -1.0124,
+        "se_sd": 0.0929,
+        "mean_cm": -8.1,
+        "sum_mac": 96
+      }
+    ],
+    "top_variant_z": -4.96,
+    "top_variant_mac": 17,
+    "bf_loo1_max_axis": 24.49
+  },
+  "NPR2": {
+    "gene": "NPR2",
+    "n_variants": 880,
+    "n_plof": 64,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 427,
+        "mean_sd": -0.0321,
+        "se_sd": 0.0114,
+        "mean_cm": -0.26,
+        "sum_mac": 6370
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 85,
+        "mean_sd": -0.0437,
+        "se_sd": 0.0283,
+        "mean_cm": -0.35,
+        "sum_mac": 1029
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 105,
+        "mean_sd": -0.272,
+        "se_sd": 0.0262,
+        "mean_cm": -2.18,
+        "sum_mac": 1204
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 193,
+        "mean_sd": -0.3855,
+        "se_sd": 0.0245,
+        "mean_cm": -3.08,
+        "sum_mac": 1374
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 64,
+        "mean_sd": -0.8716,
+        "se_sd": 0.0659,
+        "mean_cm": -6.97,
+        "sum_mac": 190
+      }
+    ],
+    "top_variant_z": -7.96,
+    "top_variant_mac": 580,
+    "bf_loo1_max_axis": 35.76
+  },
+  "IHH": {
+    "gene": "IHH",
+    "n_variants": 411,
+    "n_plof": 18,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 219,
+        "mean_sd": -0.0881,
+        "se_sd": 0.0128,
+        "mean_cm": -0.7,
+        "sum_mac": 5032
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 38,
+        "mean_sd": -0.2846,
+        "se_sd": 0.056,
+        "mean_cm": -2.28,
+        "sum_mac": 261
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 44,
+        "mean_sd": -0.1784,
+        "se_sd": 0.0316,
+        "mean_cm": -1.43,
+        "sum_mac": 820
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 85,
+        "mean_sd": -0.3797,
+        "se_sd": 0.0327,
+        "mean_cm": -3.04,
+        "sum_mac": 763
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 18,
+        "mean_sd": -0.8895,
+        "se_sd": 0.1188,
+        "mean_cm": -7.12,
+        "sum_mac": 58
+      }
+    ],
+    "top_variant_z": -7.34,
+    "top_variant_mac": 563,
+    "bf_loo1_max_axis": 29.82
+  },
+  "PTPN11": {
+    "gene": "PTPN11",
+    "n_variants": 403,
+    "n_plof": 12,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 157,
+        "mean_sd": -0.0372,
+        "se_sd": 0.0148,
+        "mean_cm": -0.3,
+        "sum_mac": 3773
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 37,
+        "mean_sd": -0.1037,
+        "se_sd": 0.042,
+        "mean_cm": -0.83,
+        "sum_mac": 468
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 55,
+        "mean_sd": -0.161,
+        "se_sd": 0.0445,
+        "mean_cm": -1.29,
+        "sum_mac": 414
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 138,
+        "mean_sd": -0.5802,
+        "se_sd": 0.0442,
+        "mean_cm": -4.64,
+        "sum_mac": 421
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 12,
+        "mean_sd": 0.0886,
+        "se_sd": 0.2265,
+        "mean_cm": 0.71,
+        "sum_mac": 16
+      }
+    ],
+    "top_variant_z": -8.62,
+    "top_variant_mac": 26,
+    "bf_loo1_max_axis": 24.63
+  },
+  "STC2": {
+    "gene": "STC2",
+    "n_variants": 302,
+    "n_plof": 14,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 214,
+        "mean_sd": -0.0533,
+        "se_sd": 0.0138,
+        "mean_cm": -0.43,
+        "sum_mac": 4316
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 16,
+        "mean_sd": 0.1072,
+        "se_sd": 0.1434,
+        "mean_cm": 0.86,
+        "sum_mac": 40
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 30,
+        "mean_sd": 0.159,
+        "se_sd": 0.0661,
+        "mean_cm": 1.27,
+        "sum_mac": 188
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 26,
+        "mean_sd": 0.2938,
+        "se_sd": 0.0224,
+        "mean_cm": 2.35,
+        "sum_mac": 1645
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 14,
+        "mean_sd": 0.1311,
+        "se_sd": 0.1603,
+        "mean_cm": 1.05,
+        "sum_mac": 32
+      }
+    ],
+    "top_variant_z": 12.95,
+    "top_variant_mac": 1576,
+    "bf_loo1_max_axis": 2.07
+  },
+  "NF1": {
+    "gene": "NF1",
+    "n_variants": 2085,
+    "n_plof": 201,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 886,
+        "mean_sd": -0.0085,
+        "se_sd": 0.0083,
+        "mean_cm": -0.07,
+        "sum_mac": 12065
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 222,
+        "mean_sd": -0.0575,
+        "se_sd": 0.0264,
+        "mean_cm": -0.46,
+        "sum_mac": 1183
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 299,
+        "mean_sd": -0.0037,
+        "se_sd": 0.0254,
+        "mean_cm": -0.03,
+        "sum_mac": 1276
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 443,
+        "mean_sd": -0.1437,
+        "se_sd": 0.0276,
+        "mean_cm": -1.15,
+        "sum_mac": 1086
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 201,
+        "mean_sd": -0.6021,
+        "se_sd": 0.0461,
+        "mean_cm": -4.82,
+        "sum_mac": 388
+      }
+    ],
+    "top_variant_z": -4.28,
+    "top_variant_mac": 1,
+    "bf_loo1_max_axis": 32.06
+  },
+  "CRISPLD2": {
+    "gene": "CRISPLD2",
+    "n_variants": 805,
+    "n_plof": 70,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 417,
+        "mean_sd": 0.0189,
+        "se_sd": 0.0111,
+        "mean_cm": 0.15,
+        "sum_mac": 6700
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 87,
+        "mean_sd": -0.0147,
+        "se_sd": 0.0238,
+        "mean_cm": -0.12,
+        "sum_mac": 1462
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 89,
+        "mean_sd": -0.0532,
+        "se_sd": 0.0365,
+        "mean_cm": -0.43,
+        "sum_mac": 620
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 135,
+        "mean_sd": -0.2486,
+        "se_sd": 0.019,
+        "mean_cm": -1.99,
+        "sum_mac": 2307
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 70,
+        "mean_sd": -0.1326,
+        "se_sd": 0.045,
+        "mean_cm": -1.06,
+        "sum_mac": 411
+      }
+    ],
+    "top_variant_z": -11.27,
+    "top_variant_mac": 1186,
+    "bf_loo1_max_axis": 9.74
+  },
+  "ANGPTL2": {
+    "gene": "ANGPTL2",
+    "n_variants": 544,
+    "n_plof": 47,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 242,
+        "mean_sd": -0.0343,
+        "se_sd": 0.0143,
+        "mean_cm": -0.27,
+        "sum_mac": 4004
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 61,
+        "mean_sd": -0.1139,
+        "se_sd": 0.0309,
+        "mean_cm": -0.91,
+        "sum_mac": 869
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 67,
+        "mean_sd": -0.1743,
+        "se_sd": 0.0376,
+        "mean_cm": -1.39,
+        "sum_mac": 581
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 115,
+        "mean_sd": -0.4011,
+        "se_sd": 0.0414,
+        "mean_cm": -3.21,
+        "sum_mac": 481
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 47,
+        "mean_sd": -0.4586,
+        "se_sd": 0.0757,
+        "mean_cm": -3.67,
+        "sum_mac": 144
+      }
+    ],
+    "top_variant_z": -6.45,
+    "top_variant_mac": 113,
+    "bf_loo1_max_axis": 18.47
+  },
+  "DTL": {
+    "gene": "DTL",
+    "n_variants": 698,
+    "n_plof": 76,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 455,
+        "mean_sd": -0.0252,
+        "se_sd": 0.0153,
+        "mean_cm": -0.2,
+        "sum_mac": 3489
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 34,
+        "mean_sd": -0.2055,
+        "se_sd": 0.0593,
+        "mean_cm": -1.64,
+        "sum_mac": 230
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 48,
+        "mean_sd": -0.2726,
+        "se_sd": 0.051,
+        "mean_cm": -2.18,
+        "sum_mac": 313
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 77,
+        "mean_sd": -0.2733,
+        "se_sd": 0.0334,
+        "mean_cm": -2.19,
+        "sum_mac": 737
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 76,
+        "mean_sd": -0.5567,
+        "se_sd": 0.055,
+        "mean_cm": -4.45,
+        "sum_mac": 271
+      }
+    ],
+    "top_variant_z": -4.98,
+    "top_variant_mac": 335,
+    "bf_loo1_max_axis": 14.32
+  },
+  "CRISPLD1": {
+    "gene": "CRISPLD1",
+    "n_variants": 595,
+    "n_plof": 76,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 289,
+        "mean_sd": -0.0394,
+        "se_sd": 0.0155,
+        "mean_cm": -0.32,
+        "sum_mac": 3451
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 57,
+        "mean_sd": -0.1074,
+        "se_sd": 0.0574,
+        "mean_cm": -0.86,
+        "sum_mac": 251
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 46,
+        "mean_sd": -0.1338,
+        "se_sd": 0.074,
+        "mean_cm": -1.07,
+        "sum_mac": 151
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 122,
+        "mean_sd": -0.3496,
+        "se_sd": 0.0292,
+        "mean_cm": -2.8,
+        "sum_mac": 967
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 76,
+        "mean_sd": -0.3247,
+        "se_sd": 0.0507,
+        "mean_cm": -2.6,
+        "sum_mac": 321
+      }
+    ],
+    "top_variant_z": -5.37,
+    "top_variant_mac": 82,
+    "bf_loo1_max_axis": 15.94
+  },
+  "NPR3": {
+    "gene": "NPR3",
+    "n_variants": 643,
+    "n_plof": 47,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 343,
+        "mean_sd": 0.0147,
+        "se_sd": 0.0173,
+        "mean_cm": 0.12,
+        "sum_mac": 2738
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 76,
+        "mean_sd": 0.2717,
+        "se_sd": 0.0442,
+        "mean_cm": 2.17,
+        "sum_mac": 419
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 73,
+        "mean_sd": 0.1475,
+        "se_sd": 0.0305,
+        "mean_cm": 1.18,
+        "sum_mac": 884
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 82,
+        "mean_sd": 0.4093,
+        "se_sd": 0.0358,
+        "mean_cm": 3.27,
+        "sum_mac": 642
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 47,
+        "mean_sd": 0.3043,
+        "se_sd": 0.0599,
+        "mean_cm": 2.43,
+        "sum_mac": 227
+      }
+    ],
+    "top_variant_z": 5.49,
+    "top_variant_mac": 98,
+    "bf_loo1_max_axis": 16.79
+  },
+  "DNMT3A": {
+    "gene": "DNMT3A",
+    "n_variants": 1073,
+    "n_plof": 331,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 273,
+        "mean_sd": -0.01,
+        "se_sd": 0.0155,
+        "mean_cm": -0.08,
+        "sum_mac": 3420
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 46,
+        "mean_sd": 0.101,
+        "se_sd": 0.0557,
+        "mean_cm": 0.81,
+        "sum_mac": 264
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 58,
+        "mean_sd": -0.0073,
+        "se_sd": 0.0532,
+        "mean_cm": -0.06,
+        "sum_mac": 289
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 336,
+        "mean_sd": 0.0198,
+        "se_sd": 0.0166,
+        "mean_cm": 0.16,
+        "sum_mac": 2955
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 331,
+        "mean_sd": 0.0069,
+        "se_sd": 0.0231,
+        "mean_cm": 0.06,
+        "sum_mac": 1528
+      }
+    ],
+    "top_variant_z": -4.26,
+    "top_variant_mac": 2,
+    "bf_loo1_max_axis": -1.29
+  },
+  "ASXL1": {
+    "gene": "ASXL1",
+    "n_variants": 1706,
+    "n_plof": 230,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 1179,
+        "mean_sd": 0.008,
+        "se_sd": 0.0063,
+        "mean_cm": 0.06,
+        "sum_mac": 21066
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 84,
+        "mean_sd": -0.0039,
+        "se_sd": 0.0207,
+        "mean_cm": -0.03,
+        "sum_mac": 1922
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 106,
+        "mean_sd": 0.0213,
+        "se_sd": 0.0294,
+        "mean_cm": 0.17,
+        "sum_mac": 955
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 76,
+        "mean_sd": 0.0028,
+        "se_sd": 0.0242,
+        "mean_cm": 0.02,
+        "sum_mac": 1456
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 230,
+        "mean_sd": -0.0701,
+        "se_sd": 0.0232,
+        "mean_cm": -0.56,
+        "sum_mac": 1532
+      }
+    ],
+    "top_variant_z": -5.52,
+    "top_variant_mac": 1,
+    "bf_loo1_max_axis": 0.94
+  },
+  "PPM1D": {
+    "gene": "PPM1D",
+    "n_variants": 580,
+    "n_plof": 90,
+    "bins": [
+      {
+        "label": "AM < 0.34 (Benign)",
+        "n": 377,
+        "mean_sd": -0.002,
+        "se_sd": 0.0092,
+        "mean_cm": -0.02,
+        "sum_mac": 9853
+      },
+      {
+        "label": "AM 0.34\u20130.56 (Ambig.)",
+        "n": 31,
+        "mean_sd": 0.0333,
+        "se_sd": 0.0554,
+        "mean_cm": 0.27,
+        "sum_mac": 269
+      },
+      {
+        "label": "AM 0.56\u20130.85 (Pathog.)",
+        "n": 31,
+        "mean_sd": 0.025,
+        "se_sd": 0.0551,
+        "mean_cm": 0.2,
+        "sum_mac": 272
+      },
+      {
+        "label": "AM \u2265 0.85 (High-Path.)",
+        "n": 43,
+        "mean_sd": 0.0558,
+        "se_sd": 0.0797,
+        "mean_cm": 0.45,
+        "sum_mac": 130
+      },
+      {
+        "label": "pLoF (Trunc.)",
+        "n": 90,
+        "mean_sd": 0.0214,
+        "se_sd": 0.0457,
+        "mean_cm": 0.17,
+        "sum_mac": 393
+      }
+    ],
+    "top_variant_z": -2.96,
+    "top_variant_mac": 2,
+    "bf_loo1_max_axis": -0.99
+  }
+}

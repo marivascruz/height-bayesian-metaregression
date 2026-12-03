@@ -1,0 +1,282 @@
+{
+  "cohort": "Kosmicki, Ganel et al. (Nature 2026) RGC-ME Standing Height",
+  "n_samples": 826066,
+  "n_common_conditioned": 3034,
+  "n_raw_variants_file": 42296397,
+  "n_coding_variants_raw": 12012139,
+  "n_coding_variants_pruned": 11917677,
+  "n_ld_pruned_removed": 94044,
+  "n_genes_tested": 19009,
+  "cm_per_sd": 8.0,
+  "calibration": {
+    "n_variants_total": 11917677,
+    "med_z_raw": 0.00427,
+    "mad_z_raw": 1.03011,
+    "lam_meta": 1.06113,
+    "mu_meta": -0.001211,
+    "gene_level_lambda_gc": 1.4097,
+    "tau0_trim005": 0.00557,
+    "tau0_trim025": 0.00252,
+    "tau0_used": 0.01,
+    "prior_scales": [
+      0.25,
+      0.5,
+      1.0
+    ]
+  },
+  "igll5_audit": {
+    "n_variants": 418,
+    "bf_joint": -1.031
+  },
+  "counts": {
+    "total_ge_4": 134,
+    "total_ge_3": 171,
+    "total_ge_2": 228,
+    "short_ge_2": 166,
+    "tall_ge_2": 62,
+    "new_genep_ge_4": 3,
+    "new_genep_ge_3": 12,
+    "new_genep_ge_2": 43,
+    "new_all_masks_ge_3": 6,
+    "new_all_masks_ge_2": 23,
+    "beyond_top207_ge_4": 23,
+    "beyond_top207_ge_3": 49,
+    "beyond_top207_ge_2": 98,
+    "short_new_ge_2": 33,
+    "tall_new_ge_2": 10,
+    "kosmicki_exome_bonf_genes": 371,
+    "kosmicki_top207_genes": 207
+  },
+  "driver_counts_228": {
+    "Slope of pLoF": 119,
+    "Slope of AlphaMissense": 82,
+    "Baseline Intercept": 26,
+    "Slope of Constraint": 1
+  },
+  "driver_counts_new43": {
+    "Slope of AlphaMissense": 19,
+    "Baseline Intercept": 2,
+    "Slope of pLoF": 21,
+    "Slope of Constraint": 1
+  },
+  "giant_and_chip_audit": [
+    {
+      "gene": "MUC16",
+      "category": "Giant Coding Gene",
+      "n_variants": 17823,
+      "n_plof": 1386,
+      "bf_joint": -1.68,
+      "kosmicki_gene_p": "8.60e-02"
+    },
+    {
+      "gene": "SYNE1",
+      "category": "Giant Coding Gene",
+      "n_variants": 9024,
+      "n_plof": 836,
+      "bf_joint": -1.75,
+      "kosmicki_gene_p": "3.38e-01"
+    },
+    {
+      "gene": "NEB",
+      "category": "Giant Coding Gene",
+      "n_variants": 8163,
+      "n_plof": 813,
+      "bf_joint": -1.18,
+      "kosmicki_gene_p": "7.33e-02"
+    },
+    {
+      "gene": "SYNE2",
+      "category": "Giant Coding Gene",
+      "n_variants": 7309,
+      "n_plof": 653,
+      "bf_joint": -1.53,
+      "kosmicki_gene_p": "1.30e-02"
+    },
+    {
+      "gene": "DST",
+      "category": "Giant Coding Gene",
+      "n_variants": 7296,
+      "n_plof": 395,
+      "bf_joint": -0.96,
+      "kosmicki_gene_p": "7.54e-03"
+    },
+    {
+      "gene": "DNAH11",
+      "category": "Giant Coding Gene",
+      "n_variants": 6414,
+      "n_plof": 676,
+      "bf_joint": -1.5,
+      "kosmicki_gene_p": "6.24e-02"
+    },
+    {
+      "gene": "USH2A",
+      "category": "Giant Coding Gene",
+      "n_variants": 6084,
+      "n_plof": 668,
+      "bf_joint": -1.59,
+      "kosmicki_gene_p": "4.76e-01"
+    },
+    {
+      "gene": "RYR1",
+      "category": "Giant Coding Gene",
+      "n_variants": 5677,
+      "n_plof": 494,
+      "bf_joint": -1.58,
+      "kosmicki_gene_p": "6.00e-01"
+    },
+    {
+      "gene": "PCLO",
+      "category": "Giant Coding Gene",
+      "n_variants": 5344,
+      "n_plof": 110,
+      "bf_joint": -1.61,
+      "kosmicki_gene_p": "1.13e-01"
+    },
+    {
+      "gene": "DNAH5",
+      "category": "Giant Coding Gene",
+      "n_variants": 5210,
+      "n_plof": 555,
+      "bf_joint": -1.63,
+      "kosmicki_gene_p": "5.80e-02"
+    },
+    {
+      "gene": "RYR2",
+      "category": "Giant Coding Gene",
+      "n_variants": 4151,
+      "n_plof": 279,
+      "bf_joint": -1.59,
+      "kosmicki_gene_p": "6.72e-02"
+    },
+    {
+      "gene": "DNMT3A",
+      "category": "Somatic CHIP Control",
+      "n_variants": 1073,
+      "n_plof": 331,
+      "bf_joint": -1.24,
+      "kosmicki_gene_p": "3.11e-02"
+    },
+    {
+      "gene": "ASXL1",
+      "category": "Somatic CHIP Control",
+      "n_variants": 1706,
+      "n_plof": 230,
+      "bf_joint": -0.12,
+      "kosmicki_gene_p": "3.73e-02"
+    },
+    {
+      "gene": "PPM1D",
+      "category": "Somatic CHIP Control",
+      "n_variants": 580,
+      "n_plof": 90,
+      "bf_joint": -1.27,
+      "kosmicki_gene_p": "9.10e-01"
+    }
+  ],
+  "bio_modules": [
+    {
+      "id": "endocrine_tgfb",
+      "title": "Endocrine GH-IGF1, TGF-\u03b2 & Natriuretic Peptide Signaling",
+      "color": "#10b981",
+      "direction_mix": "Bidirectional (Tall + brakes & Short \u2212 effectors)",
+      "new_genes": [
+        "SMAD3",
+        "SOCS2",
+        "GDF11",
+        "CDKN1B",
+        "GAB1",
+        "GAREM1",
+        "KBTBD2"
+      ],
+      "beyond207_genes": [
+        "NPPC",
+        "SOCS5",
+        "AKT1"
+      ],
+      "summary": "Uncovers both major Tall (+) negative-feedback growth brakes missed by Kosmicki (SMAD3 Loeys-Dietz TGF-\u03b2, SOCS2 GHR/STAT5B high-growth gigantism brake, GDF11 axial skeletal inhibitor, CDKN1B p27Kip1 gigantism brake, SOCS5) and Short (\u2212) growth-factor transducers (NPPC/Vosoritide CNP ligand of NPR2, GAB1 SHP2/IGF1R docking scaffold, KBTBD2 PI3K p85\u03b1 E3 ligase, AKT1)."
+    },
+    {
+      "id": "chromatin_histone",
+      "title": "Linker Histone H1, Chromatin Compaction & IGF-1 Epigenetics",
+      "color": "#38bdf8",
+      "direction_mix": "Predominantly Short (\u2212) compaction & Tall (+) demethylation",
+      "new_genes": [
+        "H1-10",
+        "H2AC21",
+        "HP1BP3",
+        "TLK2",
+        "SETDB1",
+        "KMT2A",
+        "TET2"
+      ],
+      "beyond207_genes": [
+        "SPIN4",
+        "KDM3B",
+        "BAZ1B",
+        "RNF40",
+        "ICE1"
+      ],
+      "summary": "Reveals a unified linker-histone/chromatin-compaction growth module led by #1 new gene H1-10 (+4.97), HP1BP3 (+3.63; mouse knockout causes IGF-1 dwarfism), TLK2 (+3.61; Mendelian MRD57 short stature), H2AC21 (+4.17), SETDB1 (chondrocyte hypertrophy arrest), KMT2A (Wiedemann-Steiner syndrome), plus germline AlphaMissense Tall (+) TET2 cleanly separated from 743 height-neutral CHIP pLoFs."
+    },
+    {
+      "id": "growth_plate_ecm",
+      "title": "Growth-Plate ECM, Chondroitin Sulfate & Collagen Maturation",
+      "color": "#f59e0b",
+      "direction_mix": "Short (\u2212) proteoglycan/MMP loss & Tall (+) ER glycosylation",
+      "new_genes": [
+        "CHSY1",
+        "COLGALT1",
+        "MMP14",
+        "RFLNA"
+      ],
+      "beyond207_genes": [
+        "PHEX"
+      ],
+      "summary": "Directly expands the aggrecan-collagen-filamin structural scaffold of the epiphyseal growth plate: CHSY1 (+3.96, Temtamy syndrome; synthesizes ACAN chondroitin sulfate chains), COLGALT1 (+3.28, procollagen hydroxylysine galactosyltransferase), MMP14 (+2.62, AF<=1e-4 +3.24, Winchester syndrome MT1-MMP), and RFLNA (+2.85, obligate Filamin-B chondrocyte partner)."
+    },
+    {
+      "id": "wnt_ck2",
+      "title": "Wnt / \u03b2-Catenin & Casein Kinase II Morphogen Cascade",
+      "color": "#a855f7",
+      "direction_mix": "Short (\u2212) morphogen signaling attenuation",
+      "new_genes": [
+        "CSNK2A2",
+        "BCL9L"
+      ],
+      "beyond207_genes": [
+        "WNT7A"
+      ],
+      "summary": "Continuous AlphaMissense meta-regression rescues CSNK2A2 (+3.84, completely invisible in Kosmicki at P = 0.014 \u2014 catalytic paralog of Okur-Chung short-stature kinase CSNK2A1) alongside Wnt/\u03b2-catenin transcriptional coactivator BCL9L (paralog of BCL9) and Fuhrmann skeletal-dysplasia ligand WNT7A (+4.51)."
+    },
+    {
+      "id": "ubiquitin_proteasome",
+      "title": "Ubiquitin-Proteasome Turnover & Deubiquitination",
+      "color": "#ef4444",
+      "direction_mix": "Bidirectional protein-stability control",
+      "new_genes": [
+        "KLHL36",
+        "USP51",
+        "USP14",
+        "ZYG11B",
+        "PSMD13"
+      ],
+      "beyond207_genes": [
+        "UBE2Z"
+      ],
+      "summary": "Highlights bidirectional proteostasis control of skeletal growth signaling: Tall (+) substrate adaptors and chromatin DUBs (KLHL36 +3.94, USP51 +3.29) paired with Short (\u2212) proteasome DUB USP14 (+3.22, invisible in Kosmicki at P = 0.0105; axJ mouse growth retardation), CRL2 N-degron E3 ligase ZYG11B (+3.02), UBE2Z (+5.00), and PSMD13."
+    },
+    {
+      "id": "rna_modification",
+      "title": "Post-Transcriptional RNA Modification & Epitranscriptomics",
+      "color": "#ec4899",
+      "direction_mix": "Short (\u2212) osteogenic differentiation control",
+      "new_genes": [
+        "ALKBH5",
+        "PUS7",
+        "MEX3B"
+      ],
+      "beyond207_genes": [],
+      "summary": "Implicates epitranscriptomic mRNA control in human skeletal stature, led by m6A RNA demethylase ALKBH5 (+2.83, invisible in Kosmicki at P = 9.75e-3; governs mesenchymal-to-osteogenic lineage commitment) and pseudouridine synthase PUS7."
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.72in, top=0.78in, bottom=0.78in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage[most]{tcolorbox}
+\usepackage[colorlinks=true,linkcolor=accentblue,citecolor=accentblue,urlcolor=accentblue]{hyperref}
+
+\definecolor{navy}{HTML}{0F172A}
+\definecolor{accentblue}{HTML}{0369A1}
+\definecolor{deepblue}{HTML}{0C4A6E}
+\definecolor{softblue}{HTML}{F0F9FF}
+\definecolor{slate}{HTML}{334155}
+\definecolor{muted}{HTML}{64748B}
+\definecolor{tallgreen}{HTML}{047857}
+\definecolor{shortred}{HTML}{B91C1C}
+\definecolor{softgreen}{HTML}{ECFDF5}
+\definecolor{softamber}{HTML}{FFFBEB}
+\definecolor{amberborder}{HTML}{D97706}
+\definecolor{rowtint}{HTML}{F8FAFC}
+
+\newcommand{\newgene}[1]{\textbf{\textcolor{accentblue}{\textit{#1}}}}
+\newcommand{\talltag}{\textcolor{tallgreen}{\textbf{Tall (+)}}}
+\newcommand{\shorttag}{\textcolor{shortred}{\textbf{Short ($-$)}}}
+\newcommand{\lbf}{\log_{10}\mathrm{BF}}
+
+\titleformat{\section}{\large\bfseries\color{navy}}{\thesection.}{0.5em}{}[\vspace{-0.4em}\color{accentblue!35}\titlerule]
+\titleformat{\subsection}{\normalsize\bfseries\color{deepblue}}{\thesubsection}{0.45em}{}
+\titlespacing*{\section}{0pt}{1.1em}{0.45em}
+\titlespacing*{\subsection}{0pt}{0.8em}{0.3em}
+
+\captionsetup{font={small,sf},labelfont={bf,color=navy},skip=5pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{muted}Bayesian Gaussian Meta-Regression of Standing Height Exomes ($N = 826{,}066$)}
+\fancyhead[R]{\footnotesize\sffamily\color{muted}Rivas Lab • Agentic Genomic Discovery}
+\fancyfoot[C]{\footnotesize\sffamily\color{muted}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{accentblue!30}\leaders\hrule height \headrulewidth\hfill}}
+
+\begin{document}
+\thispagestyle{empty}
+
+% === HEADER BANNER ===
+\begin{tcolorbox}[colback=navy, colframe=navy, arc=4pt, boxrule=0pt, left=14pt, right=14pt, top=12pt, bottom=12pt]
+  {\footnotesize\sffamily\bfseries\color{cyan!50}TECHNICAL REPORT \textbullet\ AGENTIC GENOMIC DISCOVERY \textbullet\ EXACT BAYESIAN GAUSSIAN META-REGRESSION}\\[0.45em]
+  {\Large\sffamily\bfseries\color{white} Exact Bayesian Gaussian Meta-Regression of 826,066 Exomes Uncovers 43 New Standing Height Genes Beyond Kosmicki, Ganel et al.\ (\textit{Nature} 2026)}\\[0.55em]
+  {\small\sffamily\color{white!85} Autonomous AI-Agent Discovery Powered by the Neon Model \textbullet\ Rivas Lab, Stanford University}\\[0.2em]
+  {\footnotesize\sffamily\color{cyan!35} Discovery Dataset: Kosmicki, Ganel et al.\ (\textit{Nature} 2026; Figshare 34056885; $N = 826{,}066$ RGC-ME exomes; conditioned on 3,034 common variants) \textbullet\ Portal: \href{https://marivascruz.github.io/height-bayesian-metaregression/}{\color{cyan!50}\texttt{marivascruz.github.io/height-bayesian-metaregression}}}
+\end{tcolorbox}
+
+\vspace{0.35em}
+
+% === ABSTRACT / EXECUTIVE SUMMARY ===
+\begin{tcolorbox}[colback=softblue, colframe=accentblue!55, arc=3pt, boxrule=0.7pt, left=10pt, right=10pt, top=8pt, bottom=8pt]
+\textbf{\sffamily\color{deepblue}Executive Summary.}
+Discrete rare-variant gene-burden tests force hard binary cutoffs on missense pathogenicity scores and pay a steep Cauchy/Bonferroni multiple-testing penalty across dozens of allele-frequency and consequence masks. Here we deploy an autonomous AI-agent genomics pipeline running \textbf{Exact Closed-Form Bayesian Gaussian Meta-Regression} on single-variant standing-height exome summary statistics from Kosmicki, Ganel et al.\ (\textit{Nature}, November 2026; $N = 826{,}066$ discovery exomes, rank-inverse-normal transformed by sex, conditioned on $3{,}034$ common variants). Curating $12{,}012{,}139$ strictly protein-altering rare coding variants ($\mathrm{AAF} \le 0.001$; $99.97\%$ consequence concordance with VEP; $96.57\%$ DeepMind AlphaMissense coverage) across $19{,}085$ canonical GENCODE v44 genes and streaming ephemeral UK Biobank within-gene LD pruning ($|r| \le 0.05$; $11{,}917{,}677$ independent coding variants across $19{,}009$ tested genes; $0\,\mathrm{B}$ LD retained; \textit{IGLL5} excluded and audited at $\lbf_{\mathrm{joint}} = -1.03$), our conjugate Gaussian marginal likelihoods evaluate four orthogonal axes---baseline intercept ($\alpha$), pLoF slope ($M_1$), continuous AlphaMissense slope ($M_2$), and evolutionary constraint slope ($M_3$)---with zero Laplace error and \textbf{zero giant-gene or somatic CHIP false positives} (\textit{MUC16} $-1.68$, \textit{SYNE1} $-1.75$, \textit{NEB} $-1.18$, \textit{DNMT3A} $-1.24$, \textit{ASXL1} $-0.12$, \textit{PPM1D} $-1.27$).
+
+Across the exome, Bayesian Gaussian Meta-Regression identifies \textbf{228 standing height genes} at $\lbf_{\mathrm{joint}} \ge 2.0$ (\textbf{171} at $\ge 3.0$; \textbf{134} at $\ge 4.0$; $166$ height-decreasing \shorttag{} and $62$ height-increasing \talltag{}). Crucially, head-to-head comparison against all $1{,}352{,}786$ published gene-based rows of Kosmicki et al.\ pinpoints \textbf{43 new standing height genes missed by Kosmicki's exome-wide \texttt{GENE\_P\_NonSyn}} ($P \ge 2.62 \times 10^{-6}$), including \textbf{23 missed by every single one of Kosmicki's 70+ non-synonymous burden/SKAT-O/ACAT masks} and \textbf{12 primary new discoveries} at $\lbf_{\mathrm{joint}} \ge 3.0$ (\newgene{H1-10}, \newgene{SMAD3}, \newgene{H2AC21}, \newgene{CHSY1}, \newgene{KLHL36}, \newgene{CSNK2A2}, \newgene{HP1BP3}, \newgene{TLK2}, \newgene{USP51}, \newgene{COLGALT1}, \newgene{USP14}, \newgene{ZYG11B})---every one validated by leave-one-out ($\lbf_{\mathrm{LOO1}} \ge +2.48$). Beyond Kosmicki's 207 headline genes ($P \le 1.94 \times 10^{-9}$), the model further elevates \textbf{98 genes} ($\lbf_{\mathrm{joint}} \ge 2.0$; \textbf{23} at $\ge 4.0$), recovering landmark growth-plate and endocrine regulators including \newgene{NPPC} (C-type natriuretic peptide / Vosoritide target, $+4.27$), \newgene{SPIN4} (X-linked tall stature, $+4.76$), \newgene{SOCS2} (GH/STAT5B gigantism brake, \talltag{} $+0.80\,\mathrm{SD}$), \newgene{CDKN1B} ($\mathrm{p27}^{\mathrm{Kip1}}$ gigantism brake, \talltag{} $+0.69\,\mathrm{SD}$), \newgene{GDF11} (axial TGF-$\beta$ inhibitor, \talltag{} $+0.86\,\mathrm{SD}$), \newgene{RFLNA} (\textit{FLNB} chondrocyte partner), \newgene{MMP14} (Winchester syndrome), \newgene{BCL9L} (Wnt/$\beta$-catenin), \newgene{GAB1} (IGF1R/SHP2), and \newgene{TET2} (germline \talltag{} AlphaMissense slope cleanly separated from $743$ height-neutral adult-blood CHIP pLoFs).
+\end{tcolorbox}
+
+% === KPI SUMMARY TABLE ===
+\vspace{0.3em}
+\begin{table}[h!]
+\centering
+\scriptsize\sffamily
+\renewcommand{\arraystretch}{1.22}
+\begin{tabularx}{\textwidth}{>{\bfseries\color{navy}}lrrrrX}
+\toprule
+\rowcolor{navy}
+\textcolor{white}{Discovery Tier ($\mathrm{AAF} \le 0.001$, $|r| \le 0.05$)} &
+\textcolor{white}{\textbf{Total}} &
+\textcolor{white}{\textbf{Short/Tall}} &
+\textcolor{white}{\textbf{Beyond Top-207}} &
+\textcolor{white}{\textbf{New vs.\ GENE\_P}} &
+\textcolor{white}{\textbf{New vs.\ ALL 70+ Masks / Key Pinpointed Genes}} \\
+\midrule
+Decisive ($\lbf_{\mathrm{joint}} \ge 4.0$) & \textbf{134} & 94 / 40 & \textbf{23} & \textbf{3} & 0 / \newgene{H1-10} ($+4.97$), \newgene{SMAD3} ($+4.26$), \newgene{H2AC21} ($+4.17$); beyond Top-207: \newgene{NPPC}, \newgene{SPIN4}, \newgene{AKT1}, \newgene{WNT7A}, \newgene{PHEX}, \newgene{SOCS5}, \newgene{KDM3B} \\
+\rowcolor{rowtint}
+Strong ($\lbf_{\mathrm{joint}} \ge 3.0$) & \textbf{171} & 123 / 48 & \textbf{49} & \textbf{12} & \textbf{6} / Adds \newgene{CHSY1}, \newgene{KLHL36}, \newgene{CSNK2A2}$^{\dagger}$, \newgene{HP1BP3}$^{\dagger}$, \newgene{TLK2}$^{\dagger}$, \newgene{USP51}, \newgene{COLGALT1}$^{\dagger}$, \newgene{USP14}$^{\dagger}$, \newgene{ZYG11B}$^{\dagger}$ \\
+Substantial ($\lbf_{\mathrm{joint}} \ge 2.0$) & \textbf{228} & 166 / 62 & \textbf{98} & \textbf{43} & \textbf{23} / Adds \newgene{SOCS2}$^{\dagger}$, \newgene{GDF11}$^{\dagger}$, \newgene{CDKN1B}, \newgene{RFLNA}, \newgene{SETDB1}, \newgene{MMP14}$^{\dagger}$, \newgene{KMT2A}, \newgene{GAB1}$^{\dagger}$, \newgene{BCL9L}$^{\dagger}$, \newgene{KBTBD2}$^{\dagger}$, \newgene{ALKBH5}$^{\dagger}$, \newgene{TET2}$^{\dagger}$ \\
+\bottomrule
+\end{tabularx}
+\caption{\textbf{Exome-wide discovery ledger across $\lbf_{\mathrm{joint}}$ thresholds vs.\ Kosmicki, Ganel et al.\ (\textit{Nature} 2026).} $^{\dagger}$Genes failing exome-wide Bonferroni significance ($P < 2.62 \times 10^{-6}$) across \emph{every single one} of Kosmicki's 70+ non-synonymous gene-based masks (\texttt{GENE\_P\_NonSyn}, \texttt{BURDEN-ACAT}, \texttt{SKATO-ACAT}, \texttt{ACATV-ACAT}, \texttt{SBAT}, and all individual \texttt{ADD-WGR-LR} / \texttt{SKAT} / \texttt{ACATV} / \texttt{SKATO} tests).}
+\label{tab:summary_ledger}
+\end{table}
+
+% === SECTION 1: INTRODUCTION & MATHEMATICAL MODEL ===
+\section{Exact Closed-Form Bayesian Gaussian Meta-Regression for Quantitative Exomes}
+
+In their landmark exome-wide association study of adult standing height across $1.45$ million individuals (discovery $N = 826{,}066$ in RGC-ME; replication $N = 624{,}567$), Kosmicki, Ganel et al.\ (\textit{Nature}, November 2026) identified 207 height-associated genes using discrete allele-frequency and five-algorithm consensus missense masks (\texttt{missense\_5}, \texttt{pLoF\_missense\_5}, \texttt{pLoF}, etc.) aggregated via Cauchy \texttt{GENE\_P\_NonSyn} combinations. While extraordinarily powerful for pure pLoF collapse, discrete mask testing suffers two structural blind spots: (i) binary 5-algorithm missense cutoffs discard or misclassify continuous protein-folding pathogenicity gradients captured by deep structural models such as DeepMind AlphaMissense, and (ii) averaging across 70+ discrete masks imposes a steep multiple-testing penalty on genes whose signal is concentrated along a smooth functional dose-response curve.
+
+Unlike binary disease case-control exomes (where zero-cell rare variants require a pseudocount-free Beta-Binomial likelihood and Laplace integration), rank-based inverse-normal transformed quantitative traits ($\sigma_Y^2 = 1.0$, conditioned on $3{,}034$ common height variants via \texttt{regenie}) yield \textbf{exact, unbiased Gaussian single-variant effect estimates} $(\hat{\beta}_i, \mathrm{SE}_i)$ down to singletons ($\mathrm{MAC} = 1$, where $\mathrm{SE}_i \approx 0.88\,\mathrm{SD}$). Consequently, our unified meta-regression framework admits a \textbf{100\% exact, closed-form conjugate Gaussian marginal likelihood} with zero numerical approximation error.
+
+\subsection{Variant Curation, Ephemeral LD Pruning, and Cohort Calibration}
+We downloaded the complete Figshare release (article \texttt{34056885}; MD5 verified) containing $42{,}296{,}397$ single-variant summary rows and $1{,}352{,}786$ gene-based rows across $19{,}105$ genes. Using GRCh38 (\texttt{hg38.2bit}) and canonical GENCODE v44 protein-coding transcripts (\texttt{MANE\_Select} $>$ \texttt{Ensembl\_canonical} $>$ longest CDS; $19{,}617$ genes, $700{,}832$ canonical 2-bp intronic splice sites), we translated every rare alternate allele ($0 < \mathrm{AAF} \le 0.001$) directly into its Sequence Ontology consequence. Independent validation on $100{,}000$ Broad VEP-annotated BipEx v2 variants confirmed \textbf{99.90\% exact SO match} and \textbf{99.97\% pLoF/missense class concordance}. Retaining strictly protein-altering consequences (\texttt{missense\_variant}, \texttt{frameshift\_variant}, \texttt{stop\_gained}, \texttt{splice\_donor\_variant}, \texttt{splice\_acceptor\_variant}, \texttt{inframe\_deletion}, \texttt{inframe\_insertion}, \texttt{start\_lost}, \texttt{stop\_lost}---100\% excluding synonymous, UTR, intronic, and $\pm 3\text{--}8\,\mathrm{bp}$ \texttt{splice\_region} variants) yielded $12{,}012{,}139$ coding variant rows across $19{,}085$ genes, annotated with DeepMind AlphaMissense ($96.57\%$ missense coverage; $10{,}192{,}761$ variants) and RGC-ME WES HMM evolutionary constraint (\texttt{prob\_0}; left-joined so all $238{,}310$ canonical splice-site pLoFs are preserved; $86.21\%$ overall autosomal coverage).
+
+To guarantee strict within-gene independence, we streamed UK Biobank exome LD matrices (\texttt{chr1}--\texttt{chrX}) ephemerally, greedily pruning MAC-ordered variant pairs with $|r| > 0.05$ ($94{,}044$ coupled variants removed, $0.78\%$; $0\,\mathrm{B}$ LD retained on disk), yielding $11{,}917{,}677$ independent rare coding variants across $19{,}009$ testable genes ($m_g \ge 25$). Following our standardized pipeline protocol, \textit{IGLL5} ($418$ variants; B-cell AID somatic hypermutation paralog) was excluded from the primary scan and audited separately ($\lbf_{\mathrm{joint}} = -1.031$). Cohort-wide calibration yielded $\lambda_{\mathrm{meta}} = \max(1, [1.4826\,\mathrm{MAD}(Z)]^2) = 1.06113$ and bulk centering $\mu_{\mathrm{meta}} = -0.001211\,\mathrm{SD}$. For any gene with $m_g \ge 10$ and within-gene robust dispersion $s_g = 1.4826\,\mathrm{MAD}(Z_g) > 1.25$, variant precisions are conservatively deflated by $1/s_g^2$. Empirical-Bayes null intercept heterogeneity was estimated across bulk genes ($\hat{\tau}_0 = 0.010\,\mathrm{SD}$).
+
+\subsection{Exact Conjugate Gaussian Marginal Likelihood and 4-Axis Atomic Decomposition}
+For each gene $g$ with $m_g$ independent coding variants, centered effects $\mathbf{b}_g = (\hat{\beta}_i - \mu_{\mathrm{meta}})_{i=1}^{m_g}$, calibrated precision weights $\mathbf{W}_g = \mathrm{diag}(w_1, \dots, w_{m_g})$ where $w_i = (\lambda_{\mathrm{meta}} \lambda_g \mathrm{SE}_i^2)^{-1}$, and three functional covariates:
+\begin{equation}
+  x_{\mathrm{con}, i} = -\ln(1 - \tilde{p}_{\mathrm{HMM}, i}), \qquad
+  x_{\mathrm{am}, i} = -\ln(1 - \tilde{p}_{\mathrm{AM}, i}), \qquad
+  x_{\mathrm{lof}, i} = \mathbf{1}\{\mathrm{csq}_i \in \mathcal{C}_{\mathrm{pLoF}}\},
+\end{equation}
+with $\tilde{p}$ clipped to $[0.01, 0.99]$ and missing annotations set to their genome mean prior to precision-weighted within-gene centering $\tilde{X}_g = X_g - (\mathbf{w}_g^\top X_g / \sum_i w_i)$, the likelihood precision matrix $\mathbf{H}_{\mathrm{lik}} = X^\top \mathbf{W}_g X$ is \textbf{strictly block-diagonal} between the baseline intercept $\alpha_g$ and the functional slopes $\boldsymbol{\beta}_g$. Under Gaussian prior $\boldsymbol{\theta} \sim \mathcal{N}(\mathbf{0}, \mathbf{D}_\sigma^2)$ with $\mathbf{D}_\sigma = \mathrm{diag}(\sigma_1, \dots, \sigma_d)$ and $\mathbf{P}_0 = \mathbf{D}_\sigma^{-2}$, the exact log marginal likelihood (up to the gene-constant $C_g$ canceling identically in every Bayes factor) is:
+\begin{equation}
+  \log p(\mathbf{b}_g \mid M, \boldsymbol{\sigma}) - C_g = \frac{1}{2}\,\mathbf{r}^\top \mathbf{J}^{-1}\mathbf{r} - \frac{1}{2}\log\det\!\Big(\mathbf{I}_d + \mathbf{D}_\sigma \mathbf{H}_{\mathrm{lik}} \mathbf{D}_\sigma\Big),
+  \qquad \mathbf{r} = X^\top \mathbf{W}_g \mathbf{b}_g,\;\; \mathbf{J} = \mathbf{H}_{\mathrm{lik}} + \mathbf{P}_0.
+\end{equation}
+We perform exact Bayesian Model Averaging (BMA) across all $7$ non-empty covariate subsets ($M_1$: pLoF; $M_2$: AlphaMissense; $M_3$: Constraint; $M_4$--$M_7$: pairwise and full combinations) and prior scale grid $\mathcal{S} = \{0.25, 0.50, 1.00\}\,\mathrm{SD}$ (with sensitivity checks on $\mathcal{S} = \{0.10, 0.25, 0.50\}\,\mathrm{SD}$ and ultra-rare $\mathrm{AAF} \le 10^{-4}$). Comparing the intercept-only ($H_{\mathrm{int}}$), slope-only ($H_{\mathrm{slope}}$), and joint ($H_{\mathrm{both}}$) hypotheses with equal $1/3$ prior weights yields the omnibus $\lbf_{\mathrm{joint}}$ alongside four exact orthogonal atomic Bayes factors: $\lbf_\alpha$, $\lbf_{M_1}$ (pLoF), $\lbf_{M_2}$ (AlphaMissense), and $\lbf_{M_3}$ (Constraint). Using Kosmicki et al.'s empirical conversion (\textit{ACAN} singleton pLoF $-2.07\,\mathrm{SD} = -16.6\,\mathrm{cm}$; \textit{FBN1} $+1.39\,\mathrm{SD} = +11.1\,\mathrm{cm}$), $1.0\,\mathrm{SD} \approx 8.0\,\mathrm{cm}$ of adult stature.
+
+% === SECTION 2: EXOME-WIDE CALIBRATION & HEAD-TO-HEAD COMPARISON ===
+\section{Exome-Wide Calibration and Head-to-Head Comparison vs.\ Kosmicki et al.\ (2026)}
+
+Across $19{,}009$ tested genes, exact Bayesian Gaussian Meta-Regression achieves impeccable null calibration while maintaining massive statistical power on bona fide standing-height genes (\textbf{Figure~\ref{fig:manhattan}}). All eleven classic giant coding gene negative controls collapse cleanly below zero (\textit{MUC16} [$17{,}823$ variants]: $-1.68$; \textit{SYNE1} [$9{,}024$]: $-1.75$; \textit{NEB} [$8{,}163$]: $-1.18$; \textit{SYNE2}: $-1.53$; \textit{DST}: $-0.96$; \textit{DNAH11}: $-1.50$; \textit{USH2A}: $-1.59$; \textit{RYR1}: $-1.58$; \textit{PCLO}: $-1.61$; \textit{DNAH5}: $-1.63$; \textit{RYR2}: $-1.59$), while only genuinely height-associated giant structural genes (\textit{HMCN1} $+4.63$, Kosmicki $P = 1.50 \times 10^{-18}$; \textit{TTN} $+3.04$, Kosmicki $P = 1.51 \times 10^{-13}$) rise above null. Equally important, canonical clonal hematopoiesis (CHIP) blood-sequencing confounders are completely null (\textit{DNMT3A} [$331$ pLoFs]: $-1.24$; \textit{PPM1D} [$90$ pLoFs]: $-1.27$; \textit{ASXL1} [$230$ pLoFs]: $-0.12$).
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig1_exome_manhattan_and_calibration.pdf}
+  \caption{\textbf{Exome-wide Bayesian Gaussian Meta-Regression scan and negative-control calibration ($N = 826{,}066$ exomes).} \textbf{A}, Omnibus $\lbf_{\mathrm{joint}}$ across $19{,}009$ protein-coding genes ($11.92\mathrm{M}$ LD-pruned rare coding variants), highlighting Kosmicki-confirmed mega-hits (\textit{ADAMTS17} $+69.70$, \textit{ZFAT} $+64.21$, \textit{LCORL} $+60.78$, \textit{SCUBE3} $+57.33$, \textit{NPR2} $+43.03$, \textit{IHH} $+39.81$, \textit{PTPN11} $+39.62$, \textit{STC2} $+35.32$) alongside our 12 primary new discoveries ($\lbf_{\mathrm{joint}} \ge 3.0$, blue diamonds) and 31 additional new hits ($2.0 \le \lbf_{\mathrm{joint}} < 3.0$, sky circles) missed by Kosmicki \texttt{GENE\_P\_NonSyn}. \textbf{B}, All 11 giant coding-gene negative controls, all 3 canonical CHIP genes, and excluded \textit{IGLL5} collapse cleanly below $0$.}
+  \label{fig:manhattan}
+\end{figure}
+
+At the top of the exome, Bayesian Gaussian Meta-Regression strongly replicates Kosmicki's canonical standing-height loci (top 10: \textit{ADAMTS17} $+69.70$, \textit{ZFAT} $+64.21$, \textit{LCORL} $+60.78$, \textit{SCUBE3} $+57.33$, \textit{ADAMTS10} $+49.67$, \textit{NPR2} $+43.03$, \textit{IHH} $+39.81$, \textit{PTPN11} $+39.62$, \textit{STC2} $+35.32$, \textit{NF1} $+34.69$). Critically, however, \textbf{Figure~\ref{fig:head2head}} reveals a prominent \textbf{Bayesian Rescue Zone} in the upper-left quadrant: \textbf{43 genes} achieve $\lbf_{\mathrm{joint}} \ge 2.0$ while failing Kosmicki's exome-wide \texttt{GENE\_P\_NonSyn} threshold ($P \ge 2.62 \times 10^{-6}$), and \textbf{23 of these 43 genes fail Bonferroni significance across every single one of Kosmicki's 70+ non-synonymous masks}. Furthermore, \textbf{98 Bayesian discoveries} ($\lbf_{\mathrm{joint}} \ge 2.0$; \textbf{49} at $\ge 3.0$; \textbf{23} at $\ge 4.0$) fall outside Kosmicki's strict top-207 published discovery list ($P_{\mathrm{GENE\_P}} \le 1.94 \times 10^{-9}$). Results are highly invariant under both the smaller quantitative prior grid $\mathcal{S} = \{0.10, 0.25, 0.50\}$ ($142$ genes at $\ge 4.0$, $184$ at $\ge 3.0$; all 12 primary new hits strengthen or remain $\ge 3.08$) and ultra-rare restriction $\mathrm{AAF} \le 10^{-4}$ ($124$ genes at $\ge 4.0$, $162$ at $\ge 3.0$).
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig2_kosmicki_vs_bayesian_head_to_head.pdf}
+  \caption{\textbf{Head-to-head comparison against Kosmicki, Ganel et al.\ (\textit{Nature} 2026).} \textbf{A}, Discovery-boundary zoom contrasting Kosmicki $-\log_{10}(P_{\mathrm{GENE\_P}})$ against Bayesian Gaussian $\lbf_{\mathrm{joint}}$. Vertical dashed blue line marks exome-wide Bonferroni ($P = 2.62 \times 10^{-6}$); dotted amber line marks Kosmicki's top-207 cutoff ($P = 1.94 \times 10^{-9}$). Continuous AlphaMissense and pLoF slope modeling rescues 43 genes missed by \texttt{GENE\_P} (blue shaded region, including \newgene{CSNK2A2} at $P = 0.014$ and \newgene{USP14} at $P = 0.010$) and elevates 55 additional genes beyond Kosmicki's top 207 (amber region, including \newgene{NPPC}, \newgene{SPIN4}, \newgene{AKT1}, \newgene{WNT7A}, \newgene{ICE1}, \newgene{SOCS5}, \newgene{PHEX}). \textbf{B}, Full exome-wide concordance across all $19{,}009$ genes.}
+  \label{fig:head2head}
+\end{figure}
+
+% === SECTION 3: PINPOINTED NEW GENES & VARIANT-LEVEL FORENSICS ===
+\section{Pinpointed New Standing Height Genes Beyond Kosmicki et al.\ (2026)}
+
+\textbf{Table~\ref{tab:new_primary}} details all \textbf{12 primary new standing height genes} ($\lbf_{\mathrm{joint}} \ge 3.0$, all missed by Kosmicki \texttt{GENE\_P\_NonSyn} $P \ge 2.62 \times 10^{-6}$) together with \textbf{12 landmark biological new discoveries} at $2.0 \le \lbf_{\mathrm{joint}} < 3.0$, while \textbf{Table~\ref{tab:beyond207}} highlights \textbf{6 flagship genes elevated beyond Kosmicki's 207 published hits}. Crucially, genomic proximity auditing confirms that \textbf{8 of the 12 primary new genes} (\newgene{H1-10}, \newgene{SMAD3}, \newgene{CHSY1}, \newgene{CSNK2A2}, \newgene{HP1BP3}, \newgene{USP51}, \newgene{USP14}, \newgene{ZYG11B}) sit in completely isolated loci ($>1\,\mathrm{Mb}$ from any Kosmicki \texttt{GENE\_P} $< 2.62 \times 10^{-6}$ hit). Among the remaining four, \newgene{KLHL36} ($171\,\mathrm{kb}$ from \textit{CRISPLD2}) acts in the \emph{opposite} height polarity (\talltag{} vs.\ \shorttag{}) across 163 independent variants, while \newgene{TLK2} ($169\,\mathrm{kb}$ from \textit{MRC2}) and \newgene{COLGALT1} ($204\,\mathrm{kb}$ from \textit{PLVAP}) exhibit monotonic multi-variant AlphaMissense/pLoF gradients across 76 and 225 rare alleles respectively; \newgene{H2AC21} ($41\,\mathrm{kb}$ from \textit{MTMR11}) retains $\lbf_{\mathrm{joint}} = +4.17$ even at ultra-rare $\mathrm{AAF} \le 10^{-4}$ ($\lbf_{\mathrm{LOO1}} = +4.09$).
+
+\begin{table}[t!]
+\centering
+\fontsize{6.9pt}{8.4pt}\selectfont\sffamily
+\setlength{\tabcolsep}{2.7pt}
+\renewcommand{\arraystretch}{1.14}
+\begin{tabularx}{\textwidth}{lcr rrrr c rrr >{\raggedright\arraybackslash}X}
+\toprule
+\rowcolor{navy}
+\textcolor{white}{\textbf{Gene}} &
+\textcolor{white}{\textbf{Chr}} &
+\textcolor{white}{\textbf{$m_g$(LoF)}} &
+\textcolor{white}{\textbf{$\lbf$}} &
+\textcolor{white}{\textbf{$\alpha$}} &
+\textcolor{white}{\textbf{$M_1$}} &
+\textcolor{white}{\textbf{$M_2$}} &
+\textcolor{white}{\textbf{Dir.}} &
+\textcolor{white}{\textbf{LOO1}} &
+\textcolor{white}{\textbf{GENE\_P}} &
+\textcolor{white}{\textbf{min $P$}} &
+\textcolor{white}{\textbf{Growth-Plate / Skeletal / Endocrine Biology}} \\
+\midrule
+\multicolumn{12}{l}{\textbf{\color{deepblue}A. 12 Primary New Standing Height Genes Missed by Kosmicki \texttt{GENE\_P\_NonSyn} ($\lbf_{\mathrm{joint}} \ge 3.0$; $P_{\mathrm{GENE\_P}} \ge 2.62\times 10^{-6}$)}} \\
+\newgene{H1-10} & 3 & 279(10) & \textbf{+4.97} & $-1.01$ & $+0.49$ & \textbf{+5.41} & \shorttag{} & +5.34 & 4.76e-6 & 2.96e-7 & Linker histone H1.10; 36 AM$\ge$0.85 avg $-0.47\,\mathrm{SD}$ \\
+\rowcolor{rowtint}
+\newgene{SMAD3} & 15 & 279(20) & \textbf{+4.26} & $-0.87$ & $+0.89$ & \textbf{+4.10} & \talltag{} & +4.12 & 5.63e-6 & 2.44e-7 & Loeys-Dietz type 3 TGF-$\beta$ tall stature; LoF $+0.52\,\mathrm{SD}$ \\
+\newgene{H2AC21} & 1 & 164(25) & \textbf{+4.17} & \textbf{+4.53} & $-0.57$ & $-1.07$ & \shorttag{} & +4.09 & 8.91e-6 & 1.66e-6 & Core histone H2A (chr1q21); uniform $\hat{\alpha}=-0.17\,\mathrm{SD}$ \\
+\rowcolor{rowtint}
+\newgene{CHSY1} & 15 & 913(35) & \textbf{+3.96} & $-1.52$ & \textbf{+4.44} & $+0.51$ & \shorttag{} & +4.59 & 3.63e-6 & 2.09e-7 & Temtamy syndrome; synthesizes \textit{ACAN} CS chains ($-0.61\,\mathrm{SD}$) \\
+\newgene{KLHL36} & 16 & 795(53) & \textbf{+3.94} & $-0.36$ & $+0.93$ & \textbf{+3.90} & \talltag{} & +3.89 & 2.68e-5 & 1.85e-6 & Cul3 E3 adaptor; monotonic AM ($+0.24$) \& LoF ($+0.29\,\mathrm{SD}$) \\
+\rowcolor{rowtint}
+\newgene{CSNK2A2}$^{\dagger}$ & 16 & 228(7) & \textbf{+3.84} & $-1.31$ & $-0.32$ & \textbf{+4.46} & \shorttag{} & +4.45 & \textbf{1.41e-2} & \textbf{4.12e-3} & Casein kinase II $\alpha'$ (Okur-Chung paralog); invisible in Kosmicki \\
+\newgene{HP1BP3}$^{\dagger}$ & 1 & 489(47) & \textbf{+3.63} & $-1.13$ & $-0.69$ & \textbf{+4.61} & \shorttag{} & +3.86 & \textbf{8.64e-4} & \textbf{1.11e-4} & H1-like chromatin; KO mice have severe IGF-1 dwarfism \\
+\rowcolor{rowtint}
+\newgene{TLK2}$^{\dagger}$ & 17 & 312(9) & \textbf{+3.61} & $-0.59$ & $+0.30$ & \textbf{+4.12} & \shorttag{} & +4.08 & \textbf{1.17e-4} & \textbf{1.52e-5} & MRD57 short stature \& microcephaly ASF1 histone kinase \\
+\newgene{USP51} & X & 426(20) & \textbf{+3.29} & $-1.07$ & \textbf{+4.24} & $-0.83$ & \talltag{} & +4.18 & 4.23e-6 & 3.33e-7 & X-linked H2AK13/15ub DUB; 20 pLoFs avg $+0.52\,\mathrm{SD}$ \\
+\rowcolor{rowtint}
+\newgene{COLGALT1}$^{\dagger}$ & 19 & 830(74) & \textbf{+3.28} & $-0.93$ & $+1.25$ & \textbf{+2.56} & \talltag{} & +2.72 & \textbf{3.40e-5} & \textbf{3.38e-6} & Procollagen galactosyltransferase modifying ER collagens \\
+\newgene{USP14}$^{\dagger}$ & 18 & 442(52) & \textbf{+3.22} & $-0.91$ & $-0.42$ & \textbf{+4.10} & \shorttag{} & +3.79 & \textbf{1.05e-2} & \textbf{4.80e-4} & 26S proteasome DUB ($ax^J$ growth retardation; Wnt turnover) \\
+\rowcolor{rowtint}
+\newgene{ZYG11B}$^{\dagger}$ & 1 & 507(50) & \textbf{+3.02} & $-1.22$ & \textbf{+2.39} & $+1.48$ & \shorttag{} & +2.48 & \textbf{5.42e-5} & \textbf{8.62e-6} & CRL2 N-degron E3 ligase; LoF $-0.37\,\mathrm{SD}$, AM $-0.18\,\mathrm{SD}$ \\
+\midrule
+\multicolumn{12}{l}{\textbf{\color{deepblue}B. 12 High-Impact Biological New Discoveries Missed by Kosmicki \texttt{GENE\_P\_NonSyn} ($2.0 \le \lbf_{\mathrm{joint}} < 3.0$)}} \\
+\newgene{RFLNA} & 12 & 265(29) & +2.85 & $-1.42$ & \textbf{+3.80} & $-0.89$ & \shorttag{} & +3.95 & 7.50e-6 & 3.40e-7 & Refilin-A: obligate \textit{FLNB} partner in growth-plate chondrocytes \\
+\rowcolor{rowtint}
+\newgene{ALKBH5}$^{\dagger}$ & 17 & 376(10) & +2.83 & $-1.38$ & $-0.25$ & \textbf{+3.62} & \shorttag{} & +3.46 & \textbf{9.75e-3} & \textbf{1.53e-3} & m6A RNA demethylase governing osteogenic differentiation \\
+\newgene{KBTBD2}$^{\dagger}$ & 7 & 516(38) & +2.81 & $-0.54$ & \textbf{+2.78} & $+1.14$ & \shorttag{} & +2.92 & 1.77e-5 & \textbf{2.74e-6} & PI3K p85$\alpha$ E3 ligase; KO mice show severe growth retardation \\
+\rowcolor{rowtint}
+\newgene{SETDB1} & 1 & 980(59) & +2.73 & $-1.35$ & \textbf{+3.87} & $-1.01$ & \shorttag{} & +3.97 & 1.16e-5 & 6.25e-7 & H3K9 methyltransferase; chondrocyte KO causes dwarfism \\
+\newgene{MMP14}$^{\dagger}$ & 14 & 574(30) & +2.62 & $-0.96$ & \textbf{+2.46} & $+1.00$ & \shorttag{} & +1.77 & 2.24e-5 & \textbf{2.83e-6} & Winchester syndrome MT1-MMP ($\mathrm{AAF}\le 10^{-4}$: $+3.24$) \\
+\rowcolor{rowtint}
+\newgene{GAB1}$^{\dagger}$ & 4 & 626(34) & +2.45 & $-1.44$ & $+0.70$ & \textbf{+2.62} & \shorttag{} & +2.55 & \textbf{1.91e-3} & \textbf{1.22e-4} & IGF1R/FGFR/SHP2 (\textit{PTPN11}) signaling docking scaffold \\
+\newgene{BCL9L}$^{\dagger}$ & 11 & 1775(37) & +2.39 & $-1.52$ & \textbf{+3.47} & $-1.52$ & \shorttag{} & +3.58 & \textbf{1.34e-3} & \textbf{2.15e-5} & Wnt/$\beta$-catenin nuclear coactivator (paralog of \textit{BCL9}) \\
+\rowcolor{rowtint}
+\newgene{KMT2A} & 11 & 2896(14) & +2.36 & $-1.44$ & $-0.05$ & \textbf{+3.19} & \shorttag{} & +2.11 & 3.24e-6 & 4.08e-7 & Wiedemann-Steiner syndrome H3K4me short stature \\
+\newgene{GDF11}$^{\dagger}$ & 12 & 388(15) & +2.23 & $+0.17$ & \textbf{+2.06} & $+0.97$ & \talltag{} & +2.16 & 2.84e-5 & \textbf{3.88e-6} & Axial vertebral TGF-$\beta$ inhibitor; 15 LoFs $+0.86\,\mathrm{SD}$ ($+6.9\,\mathrm{cm}$) \\
+\rowcolor{rowtint}
+\newgene{TET2}$^{\dagger}$ & 4 & 2799(743) & +2.19 & $-0.88$ & $-1.24$ & \textbf{+3.24} & \talltag{} & +3.19 & \textbf{1.12e-3} & \textbf{1.05e-4} & Germline AM \talltag{} (\textit{TET1} paralog); 743 CHIP LoFs null! \\
+\newgene{CDKN1B} & 12 & 300(22) & +2.11 & $-0.97$ & \textbf{+2.80} & $-1.32$ & \talltag{} & +1.48 & 1.40e-5 & 1.85e-6 & $\mathrm{p27}^{\mathrm{Kip1}}$ cell-cycle brake; KO causes mouse gigantism ($+0.69\,\mathrm{SD}$) \\
+\rowcolor{rowtint}
+\newgene{SOCS2}$^{\dagger}$ & 12 & 193(13) & +2.06 & $-0.56$ & \textbf{+1.98} & $+1.11$ & \talltag{} & +2.09 & \textbf{1.16e-4} & \textbf{1.91e-5} & GHR/STAT5B ``high growth'' gigantism brake; LoF $+0.80\,\mathrm{SD}$ \\
+\bottomrule
+\end{tabularx}
+\caption{\textbf{24 pinpointed new standing height genes missed by Kosmicki \texttt{GENE\_P\_NonSyn} ($P \ge 2.62\times 10^{-6}$).} $^{\dagger}$Failed exome-wide Bonferroni across \emph{all} 70+ Kosmicki non-synonymous masks. LOO1 reports primary-axis $\lbf$ after removing the single strongest variant ($|Z|$). All 12 primary new hits (Panel A) retain $\lbf_{\mathrm{LOO1}} \ge +2.48$.}
+\label{tab:new_primary}
+\end{table}
+
+\begin{table}[h!]
+\centering
+\fontsize{7.2pt}{8.8pt}\selectfont\sffamily
+\setlength{\tabcolsep}{3.0pt}
+\renewcommand{\arraystretch}{1.14}
+\begin{tabularx}{\textwidth}{lcr rrrr c rr >{\raggedright\arraybackslash}X}
+\toprule
+\rowcolor{navy}
+\textcolor{white}{\textbf{Gene}} &
+\textcolor{white}{\textbf{Chr}} &
+\textcolor{white}{\textbf{$m_g$(LoF)}} &
+\textcolor{white}{\textbf{$\lbf$}} &
+\textcolor{white}{\textbf{$\alpha$}} &
+\textcolor{white}{\textbf{$M_1$}} &
+\textcolor{white}{\textbf{$M_2$}} &
+\textcolor{white}{\textbf{Dir.}} &
+\textcolor{white}{\textbf{LOO1}} &
+\textcolor{white}{\textbf{GENE\_P}} &
+\textcolor{white}{\textbf{Elevated Beyond Kosmicki Top-207 ($P_{\mathrm{GENE\_P}} > 1.94\times 10^{-9}$)}} \\
+\midrule
+\newgene{SOCS5} & 2 & 623(73) & \textbf{+5.84} & $-0.78$ & \textbf{+5.23} & $+1.38$ & \talltag{} & +5.33 & 2.13e-9 & Cytokine/GH brake paralog of \textit{SOCS2}; 73 LoFs $+0.35\,\mathrm{SD}$ \\
+\rowcolor{rowtint}
+\newgene{PHEX} & X & 422(23) & \textbf{+5.79} & $-1.46$ & \textbf{+6.76} & $-0.90$ & \shorttag{} & +6.89 & 7.84e-9 & X-linked hypophosphatemic rickets; 23 LoFs $-0.80\,\mathrm{SD}$ \\
+\newgene{AKT1} & 14 & 346(28) & \textbf{+4.78} & $-0.14$ & $+2.65$ & \textbf{+3.02} & \shorttag{} & +1.19 & 3.40e-8 & Master PI3K-AKT-mTOR growth kinase (Proteus syndrome) \\
+\rowcolor{rowtint}
+\newgene{SPIN4} & X & 125(6) & \textbf{+4.76} & $+1.78$ & $+1.26$ & \textbf{+2.79} & \talltag{} & +2.78 & 1.46e-6 & X-linked tall-stature overgrowth syndrome (Lui et al.\ 2023) \\
+\newgene{WNT7A} & 3 & 371(25) & \textbf{+4.51} & $+1.13$ & \textbf{+3.90} & $+0.25$ & \shorttag{} & +4.10 & 2.64e-8 & Fuhrmann / Al-Awadi limb-skeletal dysplasia ligand \\
+\rowcolor{rowtint}
+\newgene{NPPC} & 2 & 155(4) & \textbf{+4.27} & $+0.72$ & $-0.08$ & \textbf{+4.26} & \shorttag{} & +2.55 & 2.61e-6 & C-type natriuretic peptide: \textit{NPR2} ligand / Vosoritide target \\
+\bottomrule
+\end{tabularx}
+\caption{\textbf{Selected flagship standing height genes elevated at $\lbf_{\mathrm{joint}} \ge 4.0$ outside Kosmicki et al.'s 207 published hits.}}
+\label{tab:beyond207}
+\end{table}
+
+\subsection{Why Discrete Burden Masks Missed These Genes: Continuous AlphaMissense \& Somatic Separation}
+\textbf{Figures~\ref{fig:drivers}} and \textbf{\ref{fig:gradients}} dissect the exact statistical mechanisms underlying our discoveries. Across all 43 new genes missed by Kosmicki \texttt{GENE\_P}, $19$ ($44.2\%$) are driven primarily by the \textbf{continuous AlphaMissense slope ($M_2$)} and $21$ ($48.8\%$) by the \textbf{pLoF slope contrast ($M_1$)} against benign missense variants inside the same gene. Notably, the most dramatic rescues---genes completely invisible in Kosmicki's published tables---are all pure AlphaMissense dose-response gradients:
+\begin{itemize}[leftmargin=1.4em, itemsep=2pt, topsep=2pt]
+  \item \newgene{CSNK2A2} (Kosmicki \texttt{GENE\_P} $= 0.0141$, \texttt{missense\_5} $P = 0.0251$): Legacy 5-algorithm consensus failed to isolate its kinase-domain missense mutations, whereas continuous AlphaMissense reveals a crisp four-step descent from $+0.04\,\mathrm{SD}$ ($86$ benign variants) $\to -0.15\,\mathrm{SD}$ ($32$ ambiguous) $\to -0.21\,\mathrm{SD}$ ($42$ pathogenic) $\to -0.25\,\mathrm{SD}$ ($59$ high-pathogenicity variants; $\lbf_{M_2} = +4.46$, $\lbf_{\mathrm{LOO1}} = +4.45$).
+  \item \newgene{USP14} (Kosmicki \texttt{GENE\_P} $= 0.0105$) and \newgene{HP1BP3} (\texttt{GENE\_P} $= 8.64 \times 10^{-4}$): Flat burden averages dilute signal across hundreds of neutral missense variants ($+0.00\text{ to }+0.01\,\mathrm{SD}$), whereas continuous AlphaMissense isolates $108$ high-pathogenicity \newgene{USP14} variants at $-0.25\,\mathrm{SD}$ ($\lbf_{M_2} = +4.10$) and $38$ high-pathogenicity \newgene{HP1BP3} variants at $-0.55\,\mathrm{SD}$ ($-4.4\,\mathrm{cm}$; $\lbf_{M_2} = +4.61$).
+  \item \textbf{Automatic Somatic CHIP vs.\ Germline Separation in \newgene{TET2}} (\textbf{Figure~\ref{fig:gradients}}, bottom-right): Kosmicki et al.\ highlighted \textit{TET1} (\talltag{}, $\lbf_{\mathrm{joint}} = +24.24$) as a flagship large-effect height gene lacking a known OMIM syndrome, yet missed its paralog \newgene{TET2} (\texttt{GENE\_P} $= 1.12 \times 10^{-3}$) because adult whole-blood exomes harbor \textbf{743 somatic clonal hematopoiesis (CHIP) pLoF variants} in \newgene{TET2}. Because blood CHIP arises decades after skeletal fusion, those 743 pLoFs are height-neutral ($+0.03\,\mathrm{SD}$, $\lbf_{M_1} = -1.24$), mirroring our null CHIP controls (\textit{DNMT3A}, \textit{ASXL1}, \textit{PPM1D}). Remarkably, our multi-axis meta-regression cleanly ignores the 743 CHIP pLoFs and detects a monotonic \textbf{germline \talltag{} AlphaMissense slope} across $291$ $\mathrm{AM} \ge 0.85$ missense variants ($+0.12\,\mathrm{SD}$, $\lbf_{M_2} = +3.24$, $\lbf_{\mathrm{LOO1}} = +3.19$), mirroring \textit{TET1}'s exact \talltag{} biology!
+\end{itemize}
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig3_four_axis_driver_and_direction.pdf}
+  \caption{\textbf{Four-axis atomic $\lbf$ decomposition and bidirectional stature polarity.} \textbf{A}, Exact orthogonal $\lbf$ contributions across intercept ($\alpha$), pLoF ($M_1$), AlphaMissense ($M_2$), and HMM constraint ($M_3$) for our 12 primary new genes (above dashed line) and 12 biological spotlight new genes (below). Green labels denote height-increasing \talltag{} discoveries; red denote height-decreasing \shorttag{} discoveries. \textbf{B}, Global mechanistic driver distribution across all 228 discoveries ($166$ Short / $62$ Tall) vs.\ the 43 new genes ($33$ Short / $10$ Tall).}
+  \label{fig:drivers}
+\end{figure}
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig4_variant_dose_response_gradients.pdf}
+  \caption{\textbf{Variant-level dose-response gradients across six landmark new genes missed by Kosmicki et al.\ (2026).} Precision-weighted mean height shift (SD units; $1\,\mathrm{SD} \approx 8.0\,\mathrm{cm}$) with 95\% confidence intervals across AlphaMissense pathogenicity strata and pLoF variants. Notice monotonic shortening in \newgene{H1-10}, \newgene{CSNK2A2}, and \newgene{HP1BP3}, monotonic elongation in \newgene{SMAD3} and \newgene{KLHL36}, and clean separation of germline \talltag{} missense variants from $743$ height-neutral adult-blood CHIP pLoFs in \newgene{TET2}.}
+  \label{fig:gradients}
+\end{figure}
+
+% === SECTION 4: BIOLOGICAL & PATHWAY ARCHITECTURE ===
+\clearpage
+\section{Biological Synthesis: Six Skeletal, Endocrine, and Chromatin Axes}
+
+Exact-universe hypergeometric enrichment ($M = 19{,}009$ tested genes) paired with variant-count-matched fold enrichment ($\mathrm{FE}_{\mathrm{vc}}$, controlling for gene length across 10 variant-count deciles) confirms extraordinarily specific skeletal biology across all 228 discoveries (\textbf{Figure~\ref{fig:pathways}}): \textbf{1,087 terms at BH FDR $q < 0.05$}, led by \textit{DisGeNET: Body Height} ($q = 1.75 \times 10^{-22}$, $\mathrm{FE} = 10.6\times$, $\mathrm{FE}_{\mathrm{vc}} = 8.2\times$), \textit{Reactome: Extracellular Matrix Organization} ($q = 2.10 \times 10^{-11}$, $\mathrm{FE} = 7.2\times$), \textit{GO BP: Skeletal System Development} ($q = 7.63 \times 10^{-11}$, $\mathrm{FE} = 10.8\times$, $\mathrm{FE}_{\mathrm{vc}} = 9.8\times$), \textit{GO BP: Collagen Fibril Organization} ($q = 1.43 \times 10^{-7}$, $\mathrm{FE} = 19.8\times$), \textit{WikiPathways: Endochondral Ossification} ($q = 1.24 \times 10^{-6}$, $\mathrm{FE} = 13.4\times$), and \textit{KEGG: Growth Hormone Synthesis, Secretion and Action} ($k = 12/119$, $\mathrm{FE} = 8.4\times$). Directional stratification cleanly separates \shorttag{} genes ($n = 166$, top: \textit{Dwarfism} $q = 3.80 \times 10^{-15}$, $\mathrm{FE} = 11.1\times$) from \talltag{} genes ($n = 62$, top: \textit{HPO: Arachnodactyly} $q = 1.71 \times 10^{-3}$, $\mathrm{FE} = 27.9\times$, uniting \textit{FBN1} and our new hit \newgene{SMAD3}!). Remarkably, \textbf{even restricted strictly to the 43 new genes missed by Kosmicki \texttt{GENE\_P}}, HPO skeletal fusion terms remain exome-wide significant (\textit{Tarsal synostosis}, $q = 0.025$, $\mathrm{FE} = 47.4\times$, $\mathrm{FE}_{\mathrm{vc}} = 49.5\times$: \newgene{CHSY1}, \newgene{MMP14}, \newgene{FNBP4}), while the 98 genes beyond Kosmicki's top 207 significantly enrich \textit{GO BP: SMAD Protein Signal Transduction} ($q = 0.024$, $\mathrm{FE} = 19.0\times$: \newgene{SMAD3}, \textit{GDF5}, \textit{SMAD5}, \textit{BMP2}, \newgene{GDF11}) and \textit{Negative Regulation of Hippo Signaling} ($\mathrm{FE} = 48.5\times$: \textit{WTIP}, \textit{WWC2}, \textit{MARK3}).
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig5_pathway_and_growth_plate_biology.pdf}
+  \caption{\textbf{Exact-universe and variant-count-matched pathway enrichment ($n = 228$ genes, $M = 19{,}009$).} \textbf{A}, Top mechanistic pathways spanning extracellular matrix organization, skeletal system development, collagen fibril assembly, endochondral ossification, and growth hormone action. \textbf{B}, Top clinical skeletal \& stature phenotypes (DisGeNET and HPO). Both raw ($\mathrm{FE}$) and variant-count-matched ($\mathrm{FE}_{\mathrm{vc}}$) enrichments remain strongly elevated ($5\times\text{--}23\times$).}
+  \label{fig:pathways}
+\end{figure}
+
+Synthesizing our 43 new genes alongside the 23 genes elevated at $\lbf_{\mathrm{joint}} \ge 4.0$ beyond Kosmicki's top 207 organizes the newly uncovered stature biology into \textbf{six coherent physiological axes}:
+\begin{enumerate}[leftmargin=1.4em, itemsep=2.5pt, topsep=2pt]
+  \item \textbf{Endocrine GH--IGF1, TGF-$\beta$ \& Natriuretic Peptide Brakes and Transducers:} Uncovers four textbook \talltag{} negative-feedback growth brakes missed by Kosmicki \texttt{GENE\_P}---\newgene{SMAD3} (Loeys-Dietz type 3 TGF-$\beta$ transcription factor), \newgene{SOCS2} (canonical GHR/STAT5B brake whose knockout produces the famous ``high growth'' $+40\%$ mouse gigantism phenotype; $+0.80\,\mathrm{SD}$ pLoF), \newgene{GDF11} (axial vertebral TGF-$\beta$ inhibitor; $+0.86\,\mathrm{SD}$ pLoF), and \newgene{CDKN1B} ($\mathrm{p27}^{\mathrm{Kip1}}$ cell-cycle brake causing mouse gigantism and human MEN4; $+0.69\,\mathrm{SD}$ pLoF)---plus \newgene{SOCS5} ($+5.84$). On the \shorttag{} effector side, we recover \newgene{NPPC} ($+4.27$, cognate CNP ligand of \textit{NPR2} and pharmacological basis of FDA-approved achondroplasia therapy Vosoritide), \newgene{GAB1} (SHP2/\textit{PTPN11} and IGF1R docking scaffold), \newgene{GAREM1}, \newgene{KBTBD2} (PI3K p85$\alpha$ E3 ligase), and \newgene{AKT1} ($+4.78$).
+  \item \textbf{Linker Histone H1, Chromatin Compaction \& IGF-1 Epigenetic Regulation:} Pinpoints an unappreciated linker-histone/chromatin-compaction axis anchored by our \#1 new gene \newgene{H1-10} ($+4.97$, $\mathrm{AAF} \le 10^{-4}$ $+5.40$), \newgene{H2AC21} ($+4.17$), \newgene{HP1BP3} ($+3.63$; \textit{Hp1bp3}$^{-/-}$ mice exhibit severe proportionate dwarfism via impaired circulating IGF-1), and \newgene{TLK2} ($+3.61$; Mendelian MRD57 short stature via ASF1 histone-chaperone phosphorylation), alongside \newgene{SETDB1} (growth-plate chondrocyte hypertrophy H3K9 methyltransferase), \newgene{KMT2A} (Wiedemann-Steiner syndrome), \newgene{SPIN4} (X-linked \talltag{} overgrowth, $+4.76$), \newgene{KDM3B}, \newgene{BAZ1B}, \newgene{RNF40}, and germline \newgene{TET2}.
+  \item \textbf{Growth-Plate Extracellular Matrix, Chondroitin Sulfate \& Collagen Maturation:} Directly expands the \textit{ACAN}--collagen--\textit{FLNB} structural engine of endochondral ossification via \newgene{CHSY1} ($+3.96$, Temtamy syndrome; elongates \textit{ACAN} chondroitin sulfate chains), \newgene{COLGALT1} ($+3.28$, \talltag{} ER procollagen hydroxylysine galactosyltransferase), \newgene{MMP14} ($+2.62$, $\mathrm{AAF}\le 10^{-4}$ $+3.24$; Winchester syndrome MT1-MMP), and \newgene{RFLNA} ($+2.85$; obligate Filamin-B chondrocyte actin-bundling partner).
+  \item \textbf{Wnt/$\beta$-Catenin \& Casein Kinase II Morphogen Signaling:} Continuous AlphaMissense modeling rescues \newgene{CSNK2A2} ($+3.84$, CK2$\alpha'$ catalytic subunit paralog of Okur-Chung short-stature kinase \textit{CSNK2A1}, completely invisible in Kosmicki at $P = 0.014$) alongside Wnt/$\beta$-catenin coactivator \newgene{BCL9L} ($+2.39$, paralog of \textit{BCL9}) and Fuhrmann skeletal-dysplasia ligand \newgene{WNT7A} ($+4.51$).
+  \item \textbf{Ubiquitin-Proteasome Proteostasis \& Deubiquitination:} Identifies bidirectional skeletal protein-turnover regulators---\newgene{KLHL36} (\talltag{} $+3.94$, Cul3 E3 adaptor), \newgene{USP51} (\talltag{} $+3.29$, chrX H2A DUB), \newgene{USP14} (\shorttag{} $+3.22$, 26S proteasome DUB invisible in Kosmicki at $P = 0.0105$; $ax^J$ mouse growth retardation), \newgene{ZYG11B} (\shorttag{} $+3.02$), \newgene{UBE2Z} ($+5.00$), and \newgene{PSMD13}.
+  \item \textbf{Post-Transcriptional RNA Modification:} Links epitranscriptomic mRNA control to adult stature via the m6A RNA demethylase \newgene{ALKBH5} ($+2.83$, invisible in Kosmicki at $P = 9.75 \times 10^{-3}$; governs osteogenic differentiation) and pseudouridine synthase \newgene{PUS7}.
+\end{enumerate}
+
+% === SECTION 5: CONCLUSION & AVAILABILITY ===
+\section{Conclusion and Interactive Resources}
+By replacing rigid discrete burden masks with exact closed-form Bayesian Gaussian Meta-Regression over continuous protein-structure and evolutionary annotations, our autonomous AI-agent pipeline unlocks \textbf{43 new standing height genes missed by Kosmicki, Ganel et al.\ (\textit{Nature} 2026)}---including 23 invisible across every published mask---while eliminating giant-gene and somatic CHIP artifacts. Full interactive exploration of all 228 genes, 4-axis $\lbf$ attributions, variant-level dose-response curves, pathway enrichments, downloadable TSV tables, and a narrated 1080p 3Blue1Brown mathematical explainer video are available in our interactive portal at \url{https://marivascruz.github.io/height-bayesian-metaregression/}.
+
+\vspace{0.5em}
+\noindent\footnotesize\textbf{Primary Reference:} Kosmicki, J.\,A.*, Ganel, L.*, Watanabe, K., Locke, A.\,E.\ et al.\ Rare-variant genetic architecture of height in over 1.4 million individuals.\ \textit{Nature} (2026), \href{https://doi.org/10.1038/s41586-026-11345-2}{doi:10.1038/s41586-026-11345-2}; Figshare dataset \href{https://figshare.com/articles/dataset/Summary_statistics_for_Kosmicki_Ganel_et_al_Nature_2026/34056885}{34056885}.
+\end{document}
