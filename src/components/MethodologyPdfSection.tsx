@@ -1,5 +1,5 @@
 import React from 'react';
-import { FileText, Download, ShieldCheck, ExternalLink } from 'lucide-react';
+import { FileText, Download, ShieldCheck, ExternalLink, BookOpen, Code2 } from 'lucide-react';
 import { MathTex } from './MathTex';
 import type { HeightSummary } from '../types';
 
@@ -7,23 +7,28 @@ interface Props {
   summary: HeightSummary;
 }
 
+const MANUSCRIPT_PDF = './docs/height_bayesian_metaregression_manuscript.pdf';
+const MANUSCRIPT_TEX_URL =
+  'https://github.com/marivascruz/height-bayesian-metaregression/blob/main/manuscript/height_bayesian_metaregression_manuscript.tex';
+const BGMR_REPO_URL = 'https://github.com/marivascruz/gaussian-metaregression';
+
 export const MethodologyPdfSection: React.FC<Props> = ({ summary }) => {
   const cal = summary.calibration;
   return (
     <section id="methodology" className="scroll-mt-24 space-y-6">
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div>
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/30 text-sky-300 text-xs font-semibold mb-3">
-            <FileText className="w-3.5 h-3.5" />
-            EXACT CONJUGATE GAUSSIAN MATHEMATICS &amp; TECHNICAL REPORT PDF
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-500/10 border border-purple-400/30 text-purple-300 text-xs font-semibold mb-3">
+            <BookOpen className="w-3.5 h-3.5" />
+            RESEARCH ARTICLE MANUSCRIPT • NATURE GENETICS STYLE (11 PAGES, 6 VECTOR FIGURES)
           </div>
           <h2 className="text-2xl md:text-3xl font-bold text-white tracking-tight">
-            Statistical Methodology, Negative-Control Calibration &amp; Full Report
+            Nature Genetics-Style Manuscript, Exact Mathematics &amp; Calibration
           </h2>
         </div>
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           <a
-            href="./docs/height_bayesian_gaussian_technical_report.pdf"
+            href={MANUSCRIPT_PDF}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs font-semibold text-slate-200 transition"
@@ -31,13 +36,131 @@ export const MethodologyPdfSection: React.FC<Props> = ({ summary }) => {
             <ExternalLink className="w-3.5 h-3.5" /> Open Fullscreen PDF
           </a>
           <a
-            href="./docs/height_bayesian_gaussian_technical_report.pdf"
-            download
+            href={MANUSCRIPT_PDF}
+            download="height_bayesian_metaregression_manuscript.pdf"
             className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 text-xs font-bold transition"
           >
-            <Download className="w-3.5 h-3.5" /> Download 8-Page Report PDF
+            <Download className="w-3.5 h-3.5" /> Download Manuscript PDF (11 pp.)
           </a>
         </div>
+      </div>
+
+      {/* Nature Genetics-Style Manuscript Title & Abstract Card */}
+      <article className="rounded-2xl border border-slate-800 bg-gradient-to-br from-slate-950 via-[#0b1324] to-slate-950 p-6 shadow-xl space-y-4">
+        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800/90 pb-4">
+          <div className="space-y-1.5">
+            <div className="text-[11px] font-bold tracking-widest uppercase text-sky-400">
+              Article &nbsp;|&nbsp; Statistical Genetics &amp; Human Stature Genomics
+            </div>
+            <h3 className="text-lg sm:text-xl font-extrabold text-white tracking-tight leading-snug">
+              Exact Bayesian Gaussian Meta-Regression of 826,066 Exomes Uncovers 43 New Standing Height Genes
+            </h3>
+            <p className="text-xs text-slate-400">
+              <strong className="text-slate-200">Manuel A. Rivas</strong> · Department of Biomedical Data Science, Stanford University, Stanford, CA
+            </p>
+          </div>
+          <div className="flex flex-wrap items-center gap-2 text-[11px] font-semibold">
+            <a
+              href={MANUSCRIPT_TEX_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-purple-500/10 hover:bg-purple-500/20 border border-purple-400/30 text-purple-200 transition"
+            >
+              <FileText className="w-3.5 h-3.5" /> LaTeX Source (.tex)
+            </a>
+            <a
+              href={BGMR_REPO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-500/10 hover:bg-emerald-500/20 border border-emerald-400/30 text-emerald-200 transition"
+            >
+              <Code2 className="w-3.5 h-3.5" /> bgmr Package &amp; Claude Skills
+            </a>
+          </div>
+        </div>
+
+        <div className="rounded-xl bg-slate-900/75 border border-slate-800/90 p-4 sm:p-5 space-y-2">
+          <div className="text-xs font-bold uppercase tracking-wider text-sky-300">Abstract</div>
+          <p className="text-xs sm:text-[13px] text-slate-200 leading-relaxed">
+            Large-scale exome sequencing of adult standing height in over 1.4 million individuals (Kosmicki, Ganel et al.,{' '}
+            <em>Nature</em> 2026; public discovery release <span className="font-mono text-white">N = 826,066</span> exomes)
+            identified 207 headline genes using discrete allele-frequency and five-algorithm consensus missense masks. However,
+            hard binary cutoffs discard continuous protein-structure pathogenicity gradients, pay steep multiple-testing penalties
+            across 70+ masks, and dilute causal missense or truncating signals inside heterogeneous transcripts. Here we apply an{' '}
+            <strong className="text-white">exact closed-form Bayesian Gaussian meta-regression</strong> across 11.9 million
+            linkage-disequilibrium-pruned rare coding variants (<code className="text-sky-300">AAF ≤ 10⁻³</code>) in 19,009 genes,
+            jointly modeling baseline burden alongside protein-truncating, continuous AlphaMissense, and evolutionary constraint
+            slopes. The model achieves tight null calibration across giant-gene negative controls (median{' '}
+            <code className="text-emerald-300">log₁₀ BF_joint = −1.01</code>), identifies{' '}
+            <strong className="text-white">228 bidirectional standing height genes</strong> (166 height-decreasing, 62
+            height-increasing at <code className="text-sky-300">log₁₀ BF_joint ≥ 2.0</code>), and uncovers{' '}
+            <strong className="text-sky-300">43 new height genes</strong> missed by Kosmicki’s exome-wide{' '}
+            <code className="text-slate-200">GENE_P_NonSyn</code> test—including{' '}
+            <strong className="text-rose-300">23 missed by all 70+ published masks</strong> and{' '}
+            <strong className="text-emerald-300">12 primary discoveries</strong> (
+            <code className="text-emerald-300">log₁₀ BF_joint ≥ 3.0</code>). Biologically, these rescues organize into six skeletal
+            and endocrine axes—spanning tall-stature growth brakes (<em>SMAD3</em>, <em>SOCS2</em>, <em>GDF11</em>,{' '}
+            <em>CDKN1B</em>), linker-histone chromatin compaction (<em>H1-10</em>, <em>HP1BP3</em>, <em>TLK2</em>),
+            aggrecan–collagen matrix assembly (<em>CHSY1</em>, <em>COLGALT1</em>, <em>RFLNA</em>), and Wnt/proteostasis signaling (
+            <em>CSNK2A2</em>, <em>USP14</em>, <em>KLHL36</em>). Finally, multi-scale effect-size benchmarking against{' '}
+            <em className="text-amber-300 font-semibold">ACAN</em> (<code className="text-amber-200">1.0 SD ≈ 8.0 cm</code>)
+            explains why <em>ACAN</em>’s −16.6 cm singleton truncation effect drops fivefold in pooled pLoF masks owing to a benign
+            alternative-exon splice acceptor, shows that newly rescued missense genes (<em>HP1BP3</em>, <em>H1-10</em>,{' '}
+            <em>TLK2</em>) reach 4.8–6.0× <em>ACAN</em>’s missense shift while tall-increasing <em>GDF11</em> reaches +7.5 cm across
+            singletons, and pinpoints six single rare variants surpassing <em>ACAN</em> (led by <em>FGFR3</em> p.G380R at −29.8 cm).
+          </p>
+        </div>
+
+        <div className="flex flex-wrap items-center gap-2 text-[11px] font-mono text-slate-400">
+          <span className="px-2.5 py-1 rounded-lg bg-slate-900 border border-slate-800 text-slate-300">11 Pages</span>
+          <span className="px-2.5 py-1 rounded-lg bg-slate-900 border border-slate-800 text-slate-300">6 Vector Figures</span>
+          <span className="px-2.5 py-1 rounded-lg bg-slate-900 border border-slate-800 text-slate-300">3 Publication Tables</span>
+          <span className="px-2.5 py-1 rounded-lg bg-slate-900 border border-slate-800 text-slate-300">24 References</span>
+          <span className="px-2.5 py-1 rounded-lg bg-slate-900 border border-slate-800 text-slate-300">AI-Agent / Neon Workflow Disclosure</span>
+        </div>
+      </article>
+
+      {/* Embedded Nature Genetics-Style Manuscript PDF Viewer */}
+      <div className="rounded-2xl border border-slate-800 bg-slate-950 overflow-hidden shadow-2xl">
+        <div className="px-4 py-2.5 bg-slate-900 border-b border-slate-800 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-300">
+          <span className="font-semibold text-white">
+            Embedded Research Article Manuscript PDF — height_bayesian_metaregression_manuscript.pdf (11 Pages, 6 Vector Figures, 3 Tables)
+          </span>
+          <div className="flex items-center gap-4">
+            <a
+              href={MANUSCRIPT_TEX_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-purple-300 hover:text-purple-200 font-semibold"
+            >
+              View LaTeX Source (.tex)
+            </a>
+            <a
+              href={MANUSCRIPT_PDF}
+              download="height_bayesian_metaregression_manuscript.pdf"
+              className="text-sky-400 hover:text-sky-300 font-semibold"
+            >
+              Direct Download
+            </a>
+          </div>
+        </div>
+        <object
+          data={`${MANUSCRIPT_PDF}#view=FitH`}
+          type="application/pdf"
+          className="w-full h-[820px] bg-slate-900"
+        >
+          <div className="p-8 text-center text-sm text-slate-300 space-y-3">
+            <p>Inline PDF preview is unavailable in this browser.</p>
+            <a
+              href={MANUSCRIPT_PDF}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-sky-500 text-slate-950 font-bold"
+            >
+              <Download className="w-4 h-4" /> Open / Download Manuscript PDF (11 pp.)
+            </a>
+          </div>
+        </object>
       </div>
 
       {/* Exact Conjugate Gaussian Equations + Calibration Strip */}
@@ -123,40 +246,9 @@ export const MethodologyPdfSection: React.FC<Props> = ({ summary }) => {
             </div>
           </div>
           <p className="text-[11px] text-slate-500 mt-3 pt-2.5 border-t border-slate-800/80">
-            Every null giant coding gene (up to 17,823 rare coding variants in <code className="text-slate-300">MUC16</code>) and all three canonical adult-blood CHIP genes (<code className="text-slate-300">DNMT3A</code>, <code className="text-slate-300">ASXL1</code>, <code className="text-slate-300">PPM1D</code>) collapse strictly below zero.
+            Every null giant coding gene (up to 17,823 rare coding variants in <code className="text-slate-300">MUC16</code>) and all three canonical adult-blood CHIP negative controls (<code className="text-slate-300">DNMT3A</code>, <code className="text-slate-300">ASXL1</code>, <code className="text-slate-300">PPM1D</code>; also null in Kosmicki et al.) collapse strictly below zero.
           </p>
         </div>
-      </div>
-
-      {/* Embedded Technical Report PDF Viewer */}
-      <div className="rounded-2xl border border-slate-800 bg-slate-950 overflow-hidden shadow-2xl">
-        <div className="px-4 py-2.5 bg-slate-900 border-b border-slate-800 flex items-center justify-between text-xs text-slate-300">
-          <span className="font-semibold">
-            Embedded Technical Report PDF — Exact Bayesian Gaussian Meta-Regression of 826,066 Standing-Height Exomes (8 Pages, 5 Vector Figures)
-          </span>
-          <a
-            href="./docs/height_bayesian_gaussian_technical_report.pdf"
-            download
-            className="text-sky-400 hover:text-sky-300 font-semibold"
-          >
-            Direct Download
-          </a>
-        </div>
-        <object
-          data="./docs/height_bayesian_gaussian_technical_report.pdf"
-          type="application/pdf"
-          className="w-full h-[760px] bg-slate-900"
-        >
-          <div className="p-8 text-center text-sm text-slate-300 space-y-3">
-            <p>Inline PDF preview is unavailable in this browser.</p>
-            <a
-              href="./docs/height_bayesian_gaussian_technical_report.pdf"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-sky-500 text-slate-950 font-bold"
-            >
-              <Download className="w-4 h-4" /> Download Technical Report PDF
-            </a>
-          </div>
-        </object>
       </div>
     </section>
   );

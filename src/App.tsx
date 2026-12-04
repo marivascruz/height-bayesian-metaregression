@@ -112,7 +112,7 @@ export function App() {
               <Dna className="w-3.5 h-3.5 text-purple-400" /> Pathways
             </a>
             <a href="#methodology" className="hover:text-sky-300 transition flex items-center gap-1">
-              <FileText className="w-3.5 h-3.5 text-amber-400" /> Technical Report
+              <FileText className="w-3.5 h-3.5 text-amber-400" /> Manuscript
             </a>
           </nav>
 
@@ -159,8 +159,31 @@ export function App() {
                 <span className="text-emerald-300 font-semibold">62 Tall +</span> at log₁₀ BF_joint ≥ 2.0) and rescues{' '}
                 <strong className="text-sky-300">43 new genes missed by Kosmicki’s exome-wide GENE_P_NonSyn</strong>—including{' '}
                 <strong className="text-rose-300">23 missed by every single one of Kosmicki’s 70+ discrete masks</strong> and{' '}
-                <strong className="text-emerald-300">12 leave-one-out-verified primary discoveries</strong> (log₁₀ BF_joint ≥ 3.0).
+                <strong className="text-emerald-300">12 primary discoveries</strong> (log₁₀ BF_joint ≥ 3.0).
               </p>
+              <div className="flex flex-wrap items-center gap-2.5 pt-2">
+                <a
+                  href="#methodology"
+                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 text-xs font-bold transition shadow-lg shadow-sky-500/20"
+                >
+                  <FileText className="w-3.5 h-3.5" /> Read Nature Genetics-Style Manuscript (11 pp.)
+                </a>
+                <a
+                  href="./docs/height_bayesian_metaregression_manuscript.pdf"
+                  download="height_bayesian_metaregression_manuscript.pdf"
+                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700 text-xs font-semibold text-slate-200 transition"
+                >
+                  Download PDF <ExternalLink className="w-3 h-3" />
+                </a>
+                <a
+                  href="https://github.com/marivascruz/gaussian-metaregression"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 border border-emerald-400/35 text-xs font-semibold text-emerald-200 transition"
+                >
+                  bgmr Package &amp; Claude Skills <ExternalLink className="w-3 h-3" />
+                </a>
+              </div>
             </div>
 
             {/* KPI Grid */}
