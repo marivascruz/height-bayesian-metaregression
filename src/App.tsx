@@ -166,7 +166,7 @@ export function App() {
                   href="#methodology"
                   className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 text-xs font-bold transition shadow-lg shadow-sky-500/20"
                 >
-                  <FileText className="w-3.5 h-3.5" /> Read Nature Genetics-Style Manuscript (11 pp.)
+                  <FileText className="w-3.5 h-3.5" /> Read Research Manuscript (11 pp.)
                 </a>
                 <a
                   href="./docs/height_bayesian_metaregression_manuscript.pdf"

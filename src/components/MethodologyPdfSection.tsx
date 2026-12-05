@@ -20,10 +20,10 @@ export const MethodologyPdfSection: React.FC<Props> = ({ summary }) => {
         <div>
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-500/10 border border-purple-400/30 text-purple-300 text-xs font-semibold mb-3">
             <BookOpen className="w-3.5 h-3.5" />
-            RESEARCH ARTICLE MANUSCRIPT • NATURE GENETICS STYLE (11 PAGES, 6 VECTOR FIGURES)
+            RESEARCH ARTICLE MANUSCRIPT (11 PAGES, 6 VECTOR FIGURES)
           </div>
           <h2 className="text-2xl md:text-3xl font-bold text-white tracking-tight">
-            Nature Genetics-Style Manuscript, Exact Mathematics &amp; Calibration
+            Research Article Manuscript, Exact Mathematics &amp; Calibration
           </h2>
         </div>
         <div className="flex flex-wrap items-center gap-2">
@@ -45,7 +45,7 @@ export const MethodologyPdfSection: React.FC<Props> = ({ summary }) => {
         </div>
       </div>
 
-      {/* Nature Genetics-Style Manuscript Title & Abstract Card */}
+      {/* Research Article Manuscript Title & Abstract Card */}
       <article className="rounded-2xl border border-slate-800 bg-gradient-to-br from-slate-950 via-[#0b1324] to-slate-950 p-6 shadow-xl space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800/90 pb-4">
           <div className="space-y-1.5">
@@ -120,7 +120,7 @@ export const MethodologyPdfSection: React.FC<Props> = ({ summary }) => {
         </div>
       </article>
 
-      {/* Embedded Nature Genetics-Style Manuscript PDF Viewer */}
+      {/* Embedded Research Article Manuscript PDF Viewer */}
       <div className="rounded-2xl border border-slate-800 bg-slate-950 overflow-hidden shadow-2xl">
         <div className="px-4 py-2.5 bg-slate-900 border-b border-slate-800 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-300">
           <span className="font-semibold text-white">
