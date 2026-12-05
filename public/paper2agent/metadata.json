@@ -1,0 +1,109 @@
+{
+  "schema": "paper2agent/v1",
+  "site_id": "height-bayesian-metaregression",
+  "server_name": "height-bgmr-paper2agent",
+  "version": "1.0.0",
+  "protocol": "MCP (JSON-RPC 2.0 over stdio)",
+  "protocol_version": "2024-11-05",
+  "paper": {
+    "title": "Exact Bayesian Gaussian Meta-Regression of 826,066 Exomes Uncovers 43 New Standing Height Genes",
+    "authors": [
+      "Manuel A. Rivas"
+    ],
+    "affiliation": "Department of Biomedical Data Science, Stanford University",
+    "preprint_id": null,
+    "manuscript_pdf_url": "https://marivascruz.github.io/height-bayesian-metaregression/docs/height_bayesian_metaregression_manuscript.pdf",
+    "portal_url": "https://marivascruz.github.io/height-bayesian-metaregression/",
+    "repository_url": "https://github.com/marivascruz/height-bayesian-metaregression",
+    "package_url": "https://github.com/marivascruz/gaussian-metaregression"
+  },
+  "entrypoint": {
+    "language": "python3",
+    "script": "paper2agent/src/height_bgmr_mcp.py",
+    "raw_script_url": "https://raw.githubusercontent.com/marivascruz/height-bayesian-metaregression/main/paper2agent/src/height_bgmr_mcp.py",
+    "zero_dependency_stdlib": true,
+    "claude_mcp_add": "claude mcp add height-bgmr-paper2agent --scope user -- python3 /path/to/height-bayesian-metaregression/paper2agent/src/height_bgmr_mcp.py",
+    "one_line_remote_install": "mkdir -p ~/.rivas-paper2agent && curl -fsSL https://raw.githubusercontent.com/marivascruz/height-bayesian-metaregression/main/paper2agent/src/height_bgmr_mcp.py -o ~/.rivas-paper2agent/height_bgmr_mcp.py && claude mcp add height-bgmr-paper2agent --scope user -- python3 ~/.rivas-paper2agent/height_bgmr_mcp.py"
+  },
+  "capabilities": {
+    "tools": [
+      {
+        "name": "get_height_study_summary",
+        "description": "Return full Standing Height N=826,066 BGMR calibration, counts, giant-gene/CHIP/IGLL5 audits, and 6 bio modules."
+      },
+      {
+        "name": "query_height_discoveries",
+        "description": "Query all 228 bidirectional standing height genes with 4-axis BFs, SD/cm effect sizes, and Kosmicki cross-reference."
+      },
+      {
+        "name": "get_gene_variant_gradient",
+        "description": "Retrieve the variant-level pathogenicity/MAC effect-size gradient for any of the 81 profiled standing height genes."
+      },
+      {
+        "name": "query_height_pathways",
+        "description": "Query exact-universe and variant-count-matched (FE_vc) standing height pathway enrichments."
+      },
+      {
+        "name": "get_physiological_axes",
+        "description": "Return the six physiological stature axes synthesizing newly rescued standing height genes."
+      },
+      {
+        "name": "compute_conjugate_bgmr_gene",
+        "description": "Compute exact closed-form conjugate Bayesian Gaussian Meta-Regression (BGMR) atomic Bayes factors on variant stats."
+      }
+    ],
+    "resources": [
+      {
+        "uri": "paper://height/metadata",
+        "name": "Standing Height BGMR Paper Metadata",
+        "mimeType": "application/json"
+      },
+      {
+        "uri": "paper://height/abstract",
+        "name": "Manuscript Abstract",
+        "mimeType": "text/plain"
+      },
+      {
+        "uri": "paper://height/summary",
+        "name": "Calibration & Discovery Summary",
+        "mimeType": "application/json"
+      },
+      {
+        "uri": "paper://height/bio-modules",
+        "name": "Six Physiological Axes of Human Stature",
+        "mimeType": "application/json"
+      }
+    ],
+    "prompts": [
+      {
+        "name": "benchmark_gene_against_acan",
+        "description": "Benchmark a standing height gene's effect size (SD and cm) and variant gradient against ACAN."
+      },
+      {
+        "name": "explore_new_tall_brakes",
+        "description": "List all newly rescued height-increasing (Tall +) growth brakes missed by Kosmicki GENE_P."
+      },
+      {
+        "name": "run_bgmr_on_gene",
+        "description": "Guide running exact closed-form conjugate BGMR on user-provided quantitative exome summary statistics."
+      }
+    ]
+  },
+  "sample_prompts": [
+    "List the newly discovered height-increasing (Tall +) growth brakes missed by Kosmicki GENE_P.",
+    "Benchmark H1-10, HP1BP3, and GDF11 effect sizes against ACAN in cm.",
+    "Run exact closed-form conjugate BGMR on a custom set of variant betas, SEs, and AlphaMissense scores."
+  ],
+  "validation": {
+    "status": "PASSED",
+    "verified_at": "2026-12-05T20:05:27Z",
+    "self_test_checks": {
+      "n_samples": 826066,
+      "n_genes_tested": 19009,
+      "n_bidirectional_discoveries": 228,
+      "h1_10_gradient_found": true,
+      "live_bgmr_plof_log10BF": 6.4786
+    },
+    "verified_rpc_calls": 4
+  }
+}

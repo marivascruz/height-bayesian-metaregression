@@ -1,0 +1,29 @@
+# Standing Height Bayesian Gaussian Meta-Regression — Paper2Agent & LLM Discovery Guide
+
+> Exact Bayesian Gaussian Meta-Regression of 826,066 Exomes Uncovers 43 New Standing Height Genes (Manuel A. Rivas, Department of Biomedical Data Science, Stanford University)
+
+- Interactive Portal: https://marivascruz.github.io/height-bayesian-metaregression/
+- Manuscript PDF: https://marivascruz.github.io/height-bayesian-metaregression/docs/height_bayesian_metaregression_manuscript.pdf
+- GitHub Repository: https://github.com/marivascruz/height-bayesian-metaregression
+- Paper2Agent Metadata (JSON): https://marivascruz.github.io/height-bayesian-metaregression/paper2agent/metadata.json
+- Paper2Agent MCP Server Script: https://raw.githubusercontent.com/marivascruz/height-bayesian-metaregression/main/paper2agent/src/height_bgmr_mcp.py
+- Unified Rivas Lab Paper2Agent Hub (All 5 Sites): https://marivascruz.github.io/#paper2agent
+
+## MCP Tools (6)
+- **`get_height_study_summary`** — Return full Standing Height N=826,066 BGMR calibration, counts, giant-gene/CHIP/IGLL5 audits, and 6 bio modules.
+- **`query_height_discoveries`** — Query all 228 bidirectional standing height genes with 4-axis BFs, SD/cm effect sizes, and Kosmicki cross-reference.
+- **`get_gene_variant_gradient`** — Retrieve the variant-level pathogenicity/MAC effect-size gradient for any of the 81 profiled standing height genes.
+- **`query_height_pathways`** — Query exact-universe and variant-count-matched (FE_vc) standing height pathway enrichments.
+- **`get_physiological_axes`** — Return the six physiological stature axes synthesizing newly rescued standing height genes.
+- **`compute_conjugate_bgmr_gene`** — Compute exact closed-form conjugate Bayesian Gaussian Meta-Regression (BGMR) atomic Bayes factors on variant stats.
+
+## MCP Resources (4)
+- **`paper://height/metadata`** (`application/json`) — Paper2Agent metadata, manuscript PDF URL, and bgmr software links.
+- **`paper://height/abstract`** (`text/plain`) — Full abstract of the 11-page Standing Height BGMR manuscript.
+- **`paper://height/summary`** (`application/json`) — Full calibration, giant-gene/CHIP/IGLL5 audits, and discovery tier counts.
+- **`paper://height/bio-modules`** (`application/json`) — Structured synthesis of newly rescued stature genes across six biological modules.
+
+## One-Line Claude Code Setup
+```bash
+mkdir -p ~/.rivas-paper2agent && curl -fsSL https://raw.githubusercontent.com/marivascruz/height-bayesian-metaregression/main/paper2agent/src/height_bgmr_mcp.py -o ~/.rivas-paper2agent/height_bgmr_mcp.py && claude mcp add height-bgmr-paper2agent --scope user -- python3 ~/.rivas-paper2agent/height_bgmr_mcp.py
+```
